@@ -1451,3 +1451,1347 @@ INDUSTRIES.push({ id: "10", name: "十、記憶體與儲存模組業 (Memory & S
   if (typeof initFilters === "function") initFilters();
   if (typeof renderDirectory === "function") renderDirectory();
 })();
+
+
+
+// === Batch 7 Update (20261116_* : 112 .heic files, 33 companies, 66 new contacts + 1 updated) ===
+(function applyBatch7() {
+  if (typeof INDUSTRIES !== "undefined") {
+    const newInds = [
+      { id: "12", name: "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)", folder: "12_AI伺服器與系統代工及工業電腦業" },
+      { id: "13", name: "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)", folder: "13_晶圓代工與光電面板業" },
+      { id: "14", name: "十四、生技光學與航運其他產業 (Optics, Aviation & Others)", folder: "14_生技光學與航運其他業" }
+    ];
+    newInds.forEach(ni => {
+      if (!INDUSTRIES.some(i => i.id === ni.id)) INDUSTRIES.push(ni);
+    });
+  }
+
+  if (typeof cardsData === "undefined") return;
+
+  const extraGraceFiles = ["20261116_083219995_iOS.heic", "20261116_083228327_iOS.heic"];
+  const grace = cardsData.find(c => c.companyFolder === "上詮_3363" && c.name === "游雅芳");
+  if (grace) {
+    extraGraceFiles.forEach(f => {
+      if (!grace.files.includes(f)) grace.files.push(f);
+    });
+    grace.title = "發言人／財務長 (Acting Chief IR / CFO)";
+    grace.phone = "+886-3-5770099 #116";
+    grace.email = "ir@foci-cpo.com";
+  }
+
+  const batch7Contacts = [
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "翔緯光電 Shyawei",
+    "companyFolder": "翔緯光電_Shyawei",
+    "name": "鄭昆賢",
+    "enName": "Jackson",
+    "tier": 1,
+    "title": "總經理 (General Manager)",
+    "phone": "+886-3-4608963",
+    "mobile": "",
+    "fax": "+886-3-4608993",
+    "email": "jackson@wisforce.com.tw",
+    "address": "桃園市平鎮區金陵路四段477號1樓",
+    "files": [
+      "20261116_082103572_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "光焱科技 Enlitech (7728)",
+    "companyFolder": "光焱科技_7728",
+    "name": "廖清霖",
+    "enName": "Evan Liao",
+    "tier": 2,
+    "title": "發言人／總經理特助 (Spokesperson / Special Assistant)",
+    "phone": "+886-7-6955669 #504",
+    "mobile": "+886-911-552-889",
+    "fax": "",
+    "email": "gmo006@enli.com.tw",
+    "address": "82151 高雄市路竹區路科五路96號1F",
+    "files": [
+      "20261116_082117764_iOS.heic",
+      "20261116_082122076_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "皮托科技 Pitotech",
+    "companyFolder": "皮托科技_Pitotech",
+    "name": "黃怡禎",
+    "enName": "Annie Huang",
+    "tier": 2,
+    "title": "營運整合處 處長",
+    "phone": "04-7364000 #222",
+    "mobile": "",
+    "fax": "04-7364015",
+    "email": "pitotech@mail.pitotech.com.tw",
+    "address": "500013 彰化市金馬路二段519號12樓",
+    "files": [
+      "20261116_082146064_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "家碩科技 Gudeng Equipment (6953)",
+    "companyFolder": "家碩科技_6953",
+    "name": "石惠文",
+    "enName": "Karen Shih",
+    "tier": 3,
+    "title": "財務行政處 經理 (Manager, Finance & Admin Dept.)",
+    "phone": "03-550-6279",
+    "mobile": "0975-316-953",
+    "fax": "03-550-6277",
+    "email": "Karen.Shih@gdauto.com.tw",
+    "address": "302052 新竹縣竹北市嘉豐11路一段117號",
+    "files": [
+      "20261116_082209918_iOS.heic",
+      "20261116_082217582_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "家登精密 Gudeng Precision (3680)",
+    "companyFolder": "家登精密_3680",
+    "name": "賴柏安",
+    "enName": "Carson Lai",
+    "tier": 1,
+    "title": "財會投控管理處 財務長 (CFO)",
+    "phone": "+886-2-2268-9141 #1537",
+    "mobile": "+886-910-689-063",
+    "fax": "+886-2-2269-1943",
+    "email": "Carson.Lai@gudeng.com",
+    "address": "23678 新北市土城區中央路四段2號9樓",
+    "files": [
+      "20261116_082225529_iOS.heic",
+      "20261116_082229996_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "一元素科技 E-Elements",
+    "companyFolder": "一元素科技_EElements",
+    "name": "詹順任",
+    "enName": "Adam Chan",
+    "tier": 1,
+    "title": "營運長 (Chief Operating Officer)",
+    "phone": "886-2-2791-8139",
+    "mobile": "886-932-851-666",
+    "fax": "886-2-2792-6942",
+    "email": "adam.chan@e-elements.com.tw",
+    "address": "114 台北市內湖區瑞光路76巷61號5樓",
+    "files": [
+      "20261116_082503783_iOS.heic",
+      "20261116_082511517_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "博磊科技 Vactronics (6742)",
+    "companyFolder": "博磊科技_6742",
+    "name": "Sam Hsiao",
+    "enName": "Sam Hsiao",
+    "tier": 2,
+    "title": "代理發言人 (Substitute Spokesman)",
+    "phone": "886-37-586396 #369",
+    "mobile": "886-966-656742",
+    "fax": "886-37-586400",
+    "email": "samhsiao@vactronics.com.tw",
+    "address": "350 苗栗縣竹南鎮和興路330號",
+    "files": [
+      "20261116_083045837_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "志聖工業 C SUN (2467)",
+    "companyFolder": "志聖工業_2467",
+    "name": "吳晏城",
+    "enName": "Jamie Wu",
+    "tier": 2,
+    "title": "協理／發言人 (Director / Spokesperson)",
+    "phone": "+886-2-26010700 #14729",
+    "mobile": "0921-317031",
+    "fax": "",
+    "email": "jamie@csun.com.tw",
+    "address": "244 新北市林口區文化二路一段266號7樓之1",
+    "files": [
+      "20261116_083205059_iOS.heic",
+      "20261116_083210603_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "新應材 AEMC (4749)",
+    "companyFolder": "新應材_4749",
+    "name": "詹文雄",
+    "enName": "Vincent Chan",
+    "tier": 1,
+    "title": "董事長 (Chairman)",
+    "phone": "+886-3-4072100",
+    "mobile": "",
+    "fax": "03-4072198",
+    "email": "vincent.chan@aemc.com.tw",
+    "address": "325 桃園市龍潭區渴望園區新和路455號",
+    "files": [
+      "20261116_083852520_iOS.heic",
+      "20261116_083858092_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "新應材 AEMC (4749)",
+    "companyFolder": "新應材_4749",
+    "name": "呂韶文",
+    "enName": "Sharen Lu",
+    "tier": 2,
+    "title": "行政管理處暨資訊處 發言人／處長 (Spokesman / Director)",
+    "phone": "+886-3-4072100 #3500",
+    "mobile": "0972-128654",
+    "fax": "03-4072198",
+    "email": "sharen.lu@aemc.com.tw",
+    "address": "325 桃園市龍潭區渴望園區新和路455號",
+    "files": [
+      "20261116_083840670_iOS.heic",
+      "20261116_083845760_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "佳必琪 Jess-Link (6197)",
+    "companyFolder": "佳必琪_6197",
+    "name": "江衍坤",
+    "enName": "YK Chiang",
+    "tier": 3,
+    "title": "DNT Datacenter Networking Telecom 經理 (Manager)",
+    "phone": "886-2-8227-1658 #8315",
+    "mobile": "886-965-010-857",
+    "fax": "886-2-8227-1635",
+    "email": "yenkun_chiang@jpcco.com",
+    "address": "235 新北市中和區建一路176號9樓",
+    "files": [
+      "20261116_082136435_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "時碩工業 Global Tek (4566)",
+    "companyFolder": "時碩工業_4566",
+    "name": "蔡琇如",
+    "enName": "Sharon Tsai",
+    "tier": 2,
+    "title": "董事長室 特別助理 (Special Assistant, Chairman Office)",
+    "phone": "02-2696-3988 #3010",
+    "mobile": "",
+    "fax": "02-2696-3989",
+    "email": "sharon_tsai@globaltek.com.tw",
+    "address": "221 新北市汐止區新台五路一段94號15樓C棟",
+    "files": [
+      "20261116_082237197_iOS.heic",
+      "20261116_082241996_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "健策精密 Jentech (3653)",
+    "companyFolder": "健策精密_3653",
+    "name": "郭逢春",
+    "enName": "Alex Kuo",
+    "tier": 2,
+    "title": "行政管理中心 副總經理 (VP, Administration Center)",
+    "phone": "03-2115678 #6208",
+    "mobile": "",
+    "fax": "03-2115689",
+    "email": "alexkuo@jentech.com.tw",
+    "address": "桃園市龜山區華亞科技園區科技一路40號",
+    "files": [
+      "20261116_082256380_iOS.heic",
+      "20261116_082301332_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "力致科技 Forcecon (3483)",
+    "companyFolder": "力致科技_3483",
+    "name": "連春源",
+    "enName": "Oliver C.Y. Lien",
+    "tier": 1,
+    "title": "總經理 (General Manager)",
+    "phone": "02-8221-3136 #100",
+    "mobile": "0970-067-133",
+    "fax": "02-8221-1623",
+    "email": "Oliver_lien@forcecon.com",
+    "address": "302006 新竹縣竹北市新泰路31號2F",
+    "files": [
+      "20261116_082338902_iOS.heic",
+      "20261116_082344562_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "力致科技 Forcecon (3483)",
+    "companyFolder": "力致科技_3483",
+    "name": "鄒金華",
+    "enName": "Ivan Tsou",
+    "tier": 3,
+    "title": "海外業務處 專案管理師 (Project Manager, Overseas Sales)",
+    "phone": "02-8221-3136 #120",
+    "mobile": "0926-831-639",
+    "fax": "02-8221-1623",
+    "email": "ivan_tsou@forcecon.com",
+    "address": "302006 新竹縣竹北市新泰路31號2F",
+    "files": [
+      "20261116_082321004_iOS.heic",
+      "20261116_082328273_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "奇鋐科技 AVC (3017)",
+    "companyFolder": "奇鋐科技_3017",
+    "name": "陳易成",
+    "enName": "Allen Chen",
+    "tier": 1,
+    "title": "董事兼發言人 (Director & Spokesman)",
+    "phone": "07-815-7612 / 02-2299-6930",
+    "mobile": "",
+    "fax": "02-2298-2606",
+    "email": "allen_chen@avc.co",
+    "address": "24892 新北市新莊區五權二路24號7樓-3",
+    "files": [
+      "20261116_082410888_iOS.heic",
+      "20261116_082416753_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "奇鋐科技 AVC (3017)",
+    "companyFolder": "奇鋐科技_3017",
+    "name": "郭惠英",
+    "enName": "Patty Kuo",
+    "tier": 2,
+    "title": "營運稽核處 處長 (Head of Group Auditing Div.)",
+    "phone": "02-2299-6930 #7210",
+    "mobile": "",
+    "fax": "02-2298-2606",
+    "email": "patty_kuo@avc.co",
+    "address": "248022 新北市新莊區五權二路24號7樓-3",
+    "files": [
+      "20261116_082357708_iOS.heic",
+      "20261116_082403142_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "吳雅婷",
+    "enName": "Avril Wu",
+    "tier": 2,
+    "title": "記憶體儲存事業處 資深研究協理 (Senior Research Director)",
+    "phone": "+886-2-89786488 #951",
+    "mobile": "+886-911-211-222",
+    "fax": "",
+    "email": "avrilwu@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_083426182_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "邱宇彬",
+    "enName": "Eric Chiou",
+    "tier": 2,
+    "title": "光電事業處 研究副總 (Research VP, Display Div.)",
+    "phone": "+886-2-89786488 #920",
+    "mobile": "+886-922-920-056",
+    "fax": "",
+    "email": "ericchiou@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_083448868_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "儲于超",
+    "enName": "Roger Chu",
+    "tier": 2,
+    "title": "綠能事業處 研究副總 (Research VP, Green Energy Div.)",
+    "phone": "+886-2-89786488 #910",
+    "mobile": "+886-922-961-522",
+    "fax": "",
+    "email": "rogerchu@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_083456297_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "龔明德",
+    "enName": "Frank Kung",
+    "tier": 4,
+    "title": "半導體研究處 資深分析師 (Senior Analyst)",
+    "phone": "+886-2-89786488 #962",
+    "mobile": "+886-922-390-721",
+    "fax": "+886-2-77026898",
+    "email": "frankkung@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_083406430_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "路淑萱",
+    "enName": "Ruby Lu",
+    "tier": 4,
+    "title": "光電暨顯示器研究處 研究副理 (Assistant Research Manager)",
+    "phone": "+886-2-89786488 #928",
+    "mobile": "+886-909-559-004",
+    "fax": "+886-2-77026898",
+    "email": "rubylu@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_082948613_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "汝合媛",
+    "enName": "Caron Ju",
+    "tier": 5,
+    "title": "半導體研究處 分析師 (Analyst)",
+    "phone": "+886-2-89786488 #954",
+    "mobile": "+886-988-755-054",
+    "fax": "+886-2-77026898",
+    "email": "caronju@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_083007264_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "王豫琪",
+    "enName": "Ellie Wang",
+    "tier": 5,
+    "title": "半導體研究處 分析師 (Analyst)",
+    "phone": "+886-2-89786488 #938",
+    "mobile": "",
+    "fax": "+886-2-77026898",
+    "email": "elliewang@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_083014138_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "邱珮雯",
+    "enName": "Fion Chiu",
+    "tier": 5,
+    "title": "半導體研究處 分析師 (Analyst)",
+    "phone": "+886-2-89786488 #957",
+    "mobile": "+886-911-088-750",
+    "fax": "+886-2-77026898",
+    "email": "fionchiu@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_083354852_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "許家源",
+    "enName": "Tom Hsu",
+    "tier": 5,
+    "title": "半導體研究處 分析師 (Analyst)",
+    "phone": "+886-2-89786488 #954",
+    "mobile": "+886-928-395-456",
+    "fax": "+886-2-77026898",
+    "email": "tomhsu@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_083416056_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "蔡旻臻",
+    "enName": "Maggie Tsai",
+    "tier": 5,
+    "title": "業務處 業務專員 (Sales)",
+    "phone": "+886-2-89786488 #820",
+    "mobile": "+886-955-635-882",
+    "fax": "+886-2-25168180",
+    "email": "maggietsai@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_082959558_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "林逸豪",
+    "enName": "Deric Lin",
+    "tier": 5,
+    "title": "業務開發中心 業務 (Sales)",
+    "phone": "+886-2-89786488 #825",
+    "mobile": "+886-926-239-116",
+    "fax": "+886-2-77026898",
+    "email": "yhlin@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_083343085_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "集邦科技 TrendForce",
+    "companyFolder": "集邦科技_TrendForce",
+    "name": "張貿庭",
+    "enName": "Eric Chang",
+    "tier": 5,
+    "title": "業務處 業務 (Sales)",
+    "phone": "+886-2-89786488 #822",
+    "mobile": "+886-968-688-991",
+    "fax": "+886-2-25168180",
+    "email": "eric.chang@trendforce.com",
+    "address": "104 台北市中山區南京東路三段68號11樓",
+    "files": [
+      "20261116_083440304_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "台灣經濟研究院 TIER",
+    "companyFolder": "台灣經濟研究院_TIER",
+    "name": "孫明德 博士",
+    "enName": "Gordon Sun, Ph.D.",
+    "tier": 2,
+    "title": "景氣預測中心 主任 (Director, Macroeconomic Forecasting)",
+    "phone": "02-2586-5000 #222",
+    "mobile": "",
+    "fax": "02-2586-0997",
+    "email": "d15594@tier.org.tw",
+    "address": "10461 台北市中山區德惠街16-8號7樓",
+    "files": [
+      "20261116_083022884_iOS.heic",
+      "20261116_083028380_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "台灣經濟研究院 TIER",
+    "companyFolder": "台灣經濟研究院_TIER",
+    "name": "邱昱芳",
+    "enName": "Shih-Fang Chiu",
+    "tier": 4,
+    "title": "產經資料庫 副研究員／資深分析師",
+    "phone": "02-2586-5000 #471",
+    "mobile": "",
+    "fax": "02-2593-5543",
+    "email": "d18595@tier.org.tw",
+    "address": "104230 台北市中山區德惠街16-8號7樓",
+    "files": [
+      "20261116_083053817_iOS.heic",
+      "20261116_083059721_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "資策會 MIC (III)",
+    "companyFolder": "資策會MIC_III",
+    "name": "郭思偉",
+    "enName": "Danny Kuo",
+    "tier": 5,
+    "title": "產業情報研究所 軟體產業研究中心 產業分析師",
+    "phone": "+886-2-6631-1309",
+    "mobile": "+886-922-121-331",
+    "fax": "+886-2-2732-1353",
+    "email": "dannykuo@iii.org.tw",
+    "address": "",
+    "files": [
+      "20261116_083039166_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "工業技術研究院 ITRI",
+    "companyFolder": "工研院_ITRI",
+    "name": "許世玄 博士",
+    "enName": "Shyh-Shyuan Sheu, Ph.D.",
+    "tier": 2,
+    "title": "電光系統所 半導體晶片與設計組 副組長",
+    "phone": "03-591-2097",
+    "mobile": "",
+    "fax": "03-591-7690",
+    "email": "sssheu@itri.org.tw",
+    "address": "310401 新竹縣竹東鎮中興路四段195號11館332-1室",
+    "files": [
+      "20261116_083504071_iOS.heic",
+      "20261116_083509905_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "工業技術研究院 ITRI",
+    "companyFolder": "工研院_ITRI",
+    "name": "陳光榮",
+    "enName": "Glory Chen",
+    "tier": 2,
+    "title": "電光系統所 顯示與系統整合技術組 副組長",
+    "phone": "03-591-3282",
+    "mobile": "",
+    "fax": "",
+    "email": "CKJ@itri.org.tw",
+    "address": "31057 新竹縣竹東鎮中興路四段195號15館2樓227室",
+    "files": [
+      "20261116_083559631_iOS.heic",
+      "20261116_083604631_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "工業技術研究院 ITRI",
+    "companyFolder": "工研院_ITRI",
+    "name": "陳昌昇 博士",
+    "enName": "Chang-Sheng Chen, Ph.D.",
+    "tier": 3,
+    "title": "電光系統所 毫米波晶片與系統設計部 經理",
+    "phone": "03-591-3312 / 03-591-3927",
+    "mobile": "",
+    "fax": "03-591-7690",
+    "email": "aliceflute@itri.org.tw",
+    "address": "310401 新竹縣竹東鎮中興路四段195號11館3樓317室",
+    "files": [
+      "20261116_083532006_iOS.heic",
+      "20261116_083540796_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "工業技術研究院 ITRI",
+    "companyFolder": "工研院_ITRI",
+    "name": "李力恆 博士",
+    "enName": "Li-Heng Lee, Ph.D.",
+    "tier": 4,
+    "title": "電光系統所 半導體晶片與設計組 正工程師",
+    "phone": "03-591-7045",
+    "mobile": "",
+    "fax": "",
+    "email": "lihenglee@itri.org.tw",
+    "address": "310401 新竹縣竹東鎮中興路四段195號11館3樓34室",
+    "files": [
+      "20261116_083517400_iOS.heic",
+      "20261116_083525681_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "工業技術研究院 ITRI",
+    "companyFolder": "工研院_ITRI",
+    "name": "陳梅鈴",
+    "enName": "Chen MeiLing",
+    "tier": 5,
+    "title": "產科國際所 電子與系統研究組 研究員",
+    "phone": "03-591-4441",
+    "mobile": "",
+    "fax": "",
+    "email": "chenmeiling@itri.org.tw",
+    "address": "31057 新竹縣竹東鎮中興路四段195號10館303室",
+    "files": [
+      "20261116_083610957_iOS.heic",
+      "20261116_083615610_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "11",
+    "industry": "十一、網通與光通訊 CPO 產業 (Networking & Optical/CPO)",
+    "industryFolder": "11_網通與光通訊CPO業",
+    "company": "全新光電 VPEC (2455)",
+    "companyFolder": "全新光電_2455",
+    "name": "蔣志青",
+    "enName": "Chris Chiang",
+    "tier": 2,
+    "title": "財務處 處長／發言人 (Director / Spokesperson)",
+    "phone": "03-4192969 #706",
+    "mobile": "",
+    "fax": "03-4192979",
+    "email": "chris@vpec.com.tw",
+    "address": "324 桃園市平鎮區工業一路16號",
+    "files": [
+      "20261116_082813103_iOS.heic",
+      "20261116_082821337_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "11",
+    "industry": "十一、網通與光通訊 CPO 產業 (Networking & Optical/CPO)",
+    "industryFolder": "11_網通與光通訊CPO業",
+    "company": "上詮光纖通信 FOCI (3363)",
+    "companyFolder": "上詮_3363",
+    "name": "胡頂達",
+    "enName": "D.D. Hu",
+    "tier": 1,
+    "title": "總經理 (President)",
+    "phone": "+886-3-5770099",
+    "mobile": "",
+    "fax": "+886-3-5799153",
+    "email": "ddhu@mailsrv.foci.com.tw",
+    "address": "300091 新竹市科學園區展業二路18號",
+    "files": [
+      "20261116_083238086_iOS.heic",
+      "20261116_083244049_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "11",
+    "industry": "十一、網通與光通訊 CPO 產業 (Networking & Optical/CPO)",
+    "industryFolder": "11_網通與光通訊CPO業",
+    "company": "台灣奈微光科技 N&M",
+    "companyFolder": "台灣奈微光_NM",
+    "name": "林清富 博士",
+    "enName": "CF Lin, Ph.D.",
+    "tier": 1,
+    "title": "董事／共同創辦人、技術長、台大特聘教授",
+    "phone": "02-8792-8886",
+    "mobile": "0963-590800 / +886-988-872692",
+    "fax": "02-8792-8832",
+    "email": "cflin@nmirp.com",
+    "address": "114057 台北市內湖區行善路355號9樓",
+    "files": [
+      "20261116_083311887_iOS.heic",
+      "20261116_083332416_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "11",
+    "industry": "十一、網通與光通訊 CPO 產業 (Networking & Optical/CPO)",
+    "industryFolder": "11_網通與光通訊CPO業",
+    "company": "合聖科技 AuthenX",
+    "companyFolder": "合聖科技_AuthenX",
+    "name": "伍茂仁 博士",
+    "enName": "Paul Wu, Ph.D.",
+    "tier": 1,
+    "title": "總經理 (General Manager)",
+    "phone": "+886-3-6027416",
+    "mobile": "+886-930-819-198",
+    "fax": "",
+    "email": "PaulWu@AuthenXinc.com",
+    "address": "302052 新竹縣竹北市復興三路二段168號19樓之2",
+    "files": [
+      "20261116_083151999_iOS.heic",
+      "20261116_083157257_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "11",
+    "industry": "十一、網通與光通訊 CPO 產業 (Networking & Optical/CPO)",
+    "industryFolder": "11_網通與光通訊CPO業",
+    "company": "合聖科技 AuthenX",
+    "companyFolder": "合聖科技_AuthenX",
+    "name": "張正陽 博士",
+    "enName": "David Chang, Ph.D.",
+    "tier": 1,
+    "title": "技術長 (CTO)",
+    "phone": "+886-3-6027416",
+    "mobile": "+886-953-147-710",
+    "fax": "",
+    "email": "DChang@AuthenXinc.com",
+    "address": "302052 新竹縣竹北市復興三路二段168號19樓之2",
+    "files": [
+      "20261116_083124106_iOS.heic",
+      "20261116_083129894_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "11",
+    "industry": "十一、網通與光通訊 CPO 產業 (Networking & Optical/CPO)",
+    "industryFolder": "11_網通與光通訊CPO業",
+    "company": "合聖科技 AuthenX",
+    "companyFolder": "合聖科技_AuthenX",
+    "name": "詹玉霞",
+    "enName": "Anne Chan",
+    "tier": 2,
+    "title": "財務處長 (Director)",
+    "phone": "+886-3-6027416 #3002",
+    "mobile": "+886-952-120-333",
+    "fax": "",
+    "email": "AnneChan@AuthenXinc.com",
+    "address": "302052 新竹縣竹北市復興三路二段168號19樓之2",
+    "files": [
+      "20261116_083109496_iOS.heic",
+      "20261116_083114883_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "鴻海精密 FOXCONN (2317)",
+    "companyFolder": "鴻海精密_2317",
+    "name": "巫俊毅",
+    "enName": "James Wu",
+    "tier": 2,
+    "title": "董事長辦公室 企業溝通 特別助理",
+    "phone": "+886-2-2268-3466 #510-10001",
+    "mobile": "",
+    "fax": "",
+    "email": "james.jy.wu@foxconn.com",
+    "address": "23678 新北市土城區自由街2號",
+    "files": [
+      "20261116_083741207_iOS.heic",
+      "20261116_083746491_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "鴻海精密 FOXCONN (2317)",
+    "companyFolder": "鴻海精密_2317",
+    "name": "方文妍",
+    "enName": "Kristen Fang",
+    "tier": 3,
+    "title": "董事長辦公室 投資人關係 經理",
+    "phone": "+886-2-2268-3466 #510-10000",
+    "mobile": "",
+    "fax": "",
+    "email": "kristen.wy.fang@foxconn.com",
+    "address": "23678 新北市土城區自由街2號",
+    "files": [
+      "20261116_083806648_iOS.heic",
+      "20261116_083811404_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "鴻海精密 FOXCONN (2317)",
+    "companyFolder": "鴻海精密_2317",
+    "name": "陳慧芸",
+    "enName": "Harriet Chen",
+    "tier": 4,
+    "title": "董事長辦公室 投資人關係 資深專員",
+    "phone": "+886-2-2268-3466 #510-10009",
+    "mobile": "",
+    "fax": "",
+    "email": "harriet.hy.chen@foxconn.com",
+    "address": "23678 新北市土城區自由街2號",
+    "files": [
+      "20261116_083754532_iOS.heic",
+      "20261116_083759196_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "研華科技 Advantech (2395)",
+    "companyFolder": "研華_2395",
+    "name": "廖胤翔",
+    "enName": "Grace Liao",
+    "tier": 3,
+    "title": "董事長室 投資關係資深經理 (Senior Manager IR)",
+    "phone": "02-7732-3399 #7473",
+    "mobile": "",
+    "fax": "02-2794-7303",
+    "email": "Graceyh.Liao@advantech.com.tw",
+    "address": "114519 台北市內湖區瑞光路26巷20弄1號",
+    "files": [
+      "20261116_082448479_iOS.heic",
+      "20261116_082455003_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "研華科技 Advantech (2395)",
+    "companyFolder": "研華_2395",
+    "name": "葉佳儀",
+    "enName": "Ariel Yeh",
+    "tier": 4,
+    "title": "董事長室 投資人關係高級管理師 (IR Senior Specialist)",
+    "phone": "02-7732-3399 #7030",
+    "mobile": "",
+    "fax": "02-2794-7303",
+    "email": "Ariel.Yeh@advantech.com.tw",
+    "address": "114519 台北市內湖區瑞光路26巷20弄1號",
+    "files": [
+      "20261116_082428679_iOS.heic",
+      "20261116_082436388_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "安提國際 Aetina",
+    "companyFolder": "安提國際_Aetina",
+    "name": "Julia Tzou",
+    "enName": "Julia Tzou",
+    "tier": 3,
+    "title": "Regional Sales Manager",
+    "phone": "+886-935-643558",
+    "mobile": "+886-935-643558",
+    "fax": "+886-2-7746-1102",
+    "email": "julia_tzou@aetina.com",
+    "address": "221 新北市汐止區大同路一段237號2F-1",
+    "files": [
+      "20261116_082627699_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "台積電 TSMC (2330)",
+    "companyFolder": "台積電_2330",
+    "name": "蘇志凱",
+    "enName": "Jeffrey Su",
+    "tier": 2,
+    "title": "法人關係處 處長 (Director, IR Division)",
+    "phone": "03-5636688 #7122089",
+    "mobile": "",
+    "fax": "",
+    "email": "jeff_su@tsmc.com",
+    "address": "300096 新竹科學園區力行六路8號",
+    "files": [
+      "20261116_083820119_iOS.heic",
+      "20261116_083825015_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "世界先進 VIS (5347)",
+    "companyFolder": "世界先進_5347",
+    "name": "黃惠蘭",
+    "enName": "Amanda Huang",
+    "tier": 1,
+    "title": "財務副總經理暨財務長 (VP of Finance & CFO)",
+    "phone": "03-5770355 #1002",
+    "mobile": "",
+    "fax": "03-5777102",
+    "email": "hlhuangn@vis.com.tw",
+    "address": "30077 新竹科學園區園區三路123號",
+    "files": [
+      "20261116_082859418_iOS.heic",
+      "20261116_082905203_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "世界先進 VIS (5347)",
+    "companyFolder": "世界先進_5347",
+    "name": "劉貞芸",
+    "enName": "Janey Liu",
+    "tier": 3,
+    "title": "法人投資關係部 部經理 (Department Manager, IR)",
+    "phone": "03-5770355 #1421",
+    "mobile": "",
+    "fax": "03-5788572",
+    "email": "cyliuc@vis.com.tw",
+    "address": "300096 新竹科學園區園區三路123號",
+    "files": [
+      "20261116_082846296_iOS.heic",
+      "20261116_082853140_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "世界先進 VIS (5347)",
+    "companyFolder": "世界先進_5347",
+    "name": "傅國祺",
+    "enName": "Colin Fu",
+    "tier": 4,
+    "title": "法人投資關係部 主任管理師 (Principal Administrator, IR)",
+    "phone": "03-5770355 #1425",
+    "mobile": "",
+    "fax": "03-5788572",
+    "email": "kcfua@vis.com.tw",
+    "address": "300096 新竹科學園區園區三路123號",
+    "files": [
+      "20261116_082831164_iOS.heic",
+      "20261116_082837543_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "友達光電 AUO (2409)",
+    "companyFolder": "友達光電_2409",
+    "name": "蘇厚合",
+    "enName": "Jerry Su",
+    "tier": 2,
+    "title": "投資人關係室 資深處長 (Senior Director, IR Office)",
+    "phone": "+886-3-500-8800 #502100",
+    "mobile": "",
+    "fax": "",
+    "email": "Jerry.Su@auo.com",
+    "address": "300091 新竹市東區工業東三路1號",
+    "files": [
+      "20261116_083700654_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "友達光電 AUO (2409)",
+    "companyFolder": "友達光電_2409",
+    "name": "趙銘慧",
+    "enName": "Julia MH Chao",
+    "tier": 3,
+    "title": "財務規劃處 法人關係部 經理 (Senior Manager, IR)",
+    "phone": "03-500-8800 #3771",
+    "mobile": "",
+    "fax": "",
+    "email": "Julia.MH.Chao@auo.com",
+    "address": "30078 新竹市東區科學園區力行二路1號",
+    "files": [
+      "20261116_083649158_iOS.heic",
+      "20261116_083654274_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "友達光電 AUO (2409)",
+    "companyFolder": "友達光電_2409",
+    "name": "楊雯葳",
+    "enName": "Carina Yang",
+    "tier": 4,
+    "title": "財務規劃處 法人關係部 高級管理師 (Senior Specialist, IR)",
+    "phone": "03-500-8800 #501442",
+    "mobile": "",
+    "fax": "",
+    "email": "Carina.Yang@auo.com",
+    "address": "30078 新竹市東區科學園區力行二路1號",
+    "files": [
+      "20261116_083635070_iOS.heic",
+      "20261116_083642410_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "元太科技 E Ink (8069)",
+    "companyFolder": "元太科技_8069",
+    "name": "陳樂群",
+    "enName": "Lloyd Chen",
+    "tier": 1,
+    "title": "董事長室-財控中心 財務長 (CFO)",
+    "phone": "03-564-3200",
+    "mobile": "",
+    "fax": "",
+    "email": "lloyd.chen@eink.com",
+    "address": "300 新竹市科學園區力行一路3號",
+    "files": [
+      "20261116_082734391_iOS.heic",
+      "20261116_082740332_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "元太科技 E Ink (8069)",
+    "companyFolder": "元太科技_8069",
+    "name": "鄭又哲",
+    "enName": "Yu Che Cheng",
+    "tier": 4,
+    "title": "財務處-專案部 (Finance Div. - Project Dept.)",
+    "phone": "03-396-0800 #13210",
+    "mobile": "",
+    "fax": "",
+    "email": "yuche.cheng@eink.com",
+    "address": "333 桃園市龜山區華亞二路199號",
+    "files": [
+      "20261116_082753564_iOS.heic",
+      "20261116_082759982_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "富采投控 Ennostar (3714)",
+    "companyFolder": "富采投控_3714",
+    "name": "張博儀",
+    "enName": "BY Chang",
+    "tier": 2,
+    "title": "財會暨風險管理室 副總經理 (Vice President)",
+    "phone": "+886-3-567-9000 #339100",
+    "mobile": "",
+    "fax": "+886-3-577-9900",
+    "email": "BY_Chang@Ennostar.com",
+    "address": "300 新竹市公道五路三段1號7樓之5",
+    "files": [
+      "20261116_082654946_iOS.heic",
+      "20261116_082701826_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "富采投控 Ennostar (3714)",
+    "companyFolder": "富采投控_3714",
+    "name": "曾家煒",
+    "enName": "Damon Tzeng",
+    "tier": 3,
+    "title": "財會暨風險管理室 經理 (Manager)",
+    "phone": "+886-3-567-9000 #339104",
+    "mobile": "",
+    "fax": "+886-3-577-9900",
+    "email": "Damon_Tzeng@Ennostar.com",
+    "address": "300 新竹市公道五路三段1號7樓之5",
+    "files": [
+      "20261116_082714802_iOS.heic",
+      "20261116_082720986_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "明基材料 BenQ Materials (8215)",
+    "companyFolder": "明基材料_8215",
+    "name": "張慧君",
+    "enName": "Jean Chang",
+    "tier": 3,
+    "title": "財務處 財務長特別助理 (Executive Assistant to CFO)",
+    "phone": "03-374-8800 #2806",
+    "mobile": "0988-125700",
+    "fax": "03-361-9900",
+    "email": "Jean.Chang@BenQMaterials.com",
+    "address": "333403 桃園市龜山區建國東路29號",
+    "files": [
+      "20261116_083730656_iOS.heic",
+      "20261116_083734433_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "聚積科技 Macroblock (3527)",
+    "companyFolder": "聚積科技_3527",
+    "name": "黃炳凱",
+    "enName": "Kerry Huang",
+    "tier": 2,
+    "title": "技術市場處 副處長 (Deputy Director, Technical Marketing)",
+    "phone": "+886-3-5790068 #3200",
+    "mobile": "",
+    "fax": "+886-3-5798588",
+    "email": "kerry.huang@mblock.com.tw",
+    "address": "30072 新竹市埔頂路18號6樓之4",
+    "files": [
+      "20261116_083709651_iOS.heic",
+      "20261116_083715842_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "14",
+    "industry": "十四、生技光學與航運其他產業 (Optics, Aviation & Others)",
+    "industryFolder": "14_生技光學與航運其他業",
+    "company": "星宇航空 STARLUX Airlines (2646)",
+    "companyFolder": "星宇航空_2646",
+    "name": "張芝林",
+    "enName": "Eleanor Chang",
+    "tier": 2,
+    "title": "財務處 協理 (VP, Finance Div.)",
+    "phone": "+886-2-2791-1000 #8800",
+    "mobile": "",
+    "fax": "+886-2-8791-3999",
+    "email": "eleanorchang@starlux-airlines.com",
+    "address": "114030 台北市內湖區南京東路六段382號",
+    "files": [
+      "20261116_082607917_iOS.heic",
+      "20261116_082613111_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "14",
+    "industry": "十四、生技光學與航運其他產業 (Optics, Aviation & Others)",
+    "industryFolder": "14_生技光學與航運其他業",
+    "company": "星宇航空 STARLUX Airlines (2646)",
+    "companyFolder": "星宇航空_2646",
+    "name": "林欣慧",
+    "enName": "Daphne Lin",
+    "tier": 3,
+    "title": "財務處財務部 經理 (Director, Finance Dept.)",
+    "phone": "+886-2-2791-1000 #8806",
+    "mobile": "",
+    "fax": "+886-2-8791-3999",
+    "email": "daphnelin@starlux-airlines.com",
+    "address": "114030 台北市內湖區南京東路六段382號",
+    "files": [
+      "20261116_082538833_iOS.heic",
+      "20261116_082543949_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "14",
+    "industry": "十四、生技光學與航運其他產業 (Optics, Aviation & Others)",
+    "industryFolder": "14_生技光學與航運其他業",
+    "company": "晶碩光學 Pegavision (6491)",
+    "companyFolder": "晶碩光學_6491",
+    "name": "郭姵縈",
+    "enName": "Kristin Kuo",
+    "tier": 4,
+    "title": "投資關係 (Investor Relations)",
+    "phone": "+886-3-329-8808 #61668",
+    "mobile": "",
+    "fax": "+886-3-390-0295",
+    "email": "KristinKuo@pegavision.com",
+    "address": "",
+    "files": [
+      "20261116_082520418_iOS.heic"
+    ]
+  }
+];
+  batch7Contacts.forEach(item => {
+    const exists = cardsData.some(c => c.companyFolder === item.companyFolder && c.name === item.name);
+    if (!exists) {
+      cardsData.push(item);
+    }
+  });
+
+  const totalIndustries = typeof INDUSTRIES !== "undefined" ? INDUSTRIES.length : 14;
+  const totalCompanies = new Set(cardsData.map(c => c.industryFolder + "/" + c.companyFolder)).size;
+  const totalContacts = cardsData.length;
+  const totalPhotos = cardsData.reduce((acc, c) => acc + (c.files ? c.files.length : 0), 0);
+
+  const elInd = document.getElementById("kpiIndustries");
+  const elComp = document.getElementById("kpiCompanies");
+  const elCont = document.getElementById("kpiContacts");
+  const elPhot = document.getElementById("kpiPhotos");
+  if (elInd) elInd.textContent = String(totalIndustries);
+  if (elComp) elComp.textContent = String(totalCompanies);
+  if (elCont) elCont.textContent = String(totalContacts);
+  if (elPhot) elPhot.textContent = String(totalPhotos);
+
+  const sub = document.querySelector(".hero-subtitle");
+  if (sub) {
+    sub.innerHTML = `依「產業別 ▸ 公司別 ▸ 職階高低（Tier 1 決策層至 Tier 5 工程師／研究員）」結構化歸檔 · 涵蓋 ${totalIndustries} 大產業類別 · ${totalCompanies} 家企業與金融機構 · ${totalContacts} 位真實聯絡人（共 ${totalPhotos} 張名片照片）`;
+  }
+  const foot = document.querySelector(".footer-note");
+  if (foot) {
+    foot.textContent = `資料來源：OneDrive「名片集」資料夾（共 ${totalPhotos} 張 .heic 照片已全數歸檔至 01～14 產業別／${totalCompanies} 家公司子資料夾；00_待整理_新上傳名片 已清空）`;
+  }
+
+  if (typeof initFilters === "function") initFilters();
+  if (typeof renderDirectory === "function") renderDirectory();
+})();
