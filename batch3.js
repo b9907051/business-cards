@@ -671,6 +671,1111 @@
   });
 
   // Recalculate KPIs dynamically
+
+  // === Batch 8 (20261215_*): 112 photos -> 52 new contacts + 4 updated existing contacts ===
+  const batch8Contacts = [
+  {
+    "industryId": "01",
+    "industry": "一、IC 設計業",
+    "industryFolder": "01_IC設計業",
+    "company": "瑞昱半導體 Realtek (2379)",
+    "companyFolder": "瑞昱半導體_2379",
+    "name": "黃依瑋 博士",
+    "enName": "Yee-Wei Huang, Ph.D.",
+    "tier": 2,
+    "title": "總經理室 發言人暨策略與事業拓展副總 (Spokesperson & VP, Strategy & Business Development)",
+    "phone": "+886-3-578-0211",
+    "mobile": "",
+    "fax": "+886-3-577-7655",
+    "email": "ywhuang@realtek.com",
+    "address": "300092 新竹科學園區創新二路2號",
+    "files": [
+      "20261215_060456188_iOS.heic",
+      "20261215_060501510_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "02",
+    "industry": "二、半導體封裝測試業 (OSAT)",
+    "industryFolder": "02_半導體封裝測試業_OSAT",
+    "company": "京元電子 KYEC (2449)",
+    "companyFolder": "京元電子_2449",
+    "name": "曹珮琦",
+    "enName": "Viola Tsao",
+    "tier": 3,
+    "title": "企劃處 公共事務部 經理 (Section Manager, Public Affairs Dep.)",
+    "phone": "+886-37-595666 ext.128232",
+    "mobile": "",
+    "fax": "",
+    "email": "violatsao@kyec.com.tw",
+    "address": "300 新竹市公道五路二段81號",
+    "files": [
+      "20261215_061908289_iOS.heic",
+      "20261215_061913583_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "02",
+    "industry": "二、半導體封裝測試業 (OSAT)",
+    "industryFolder": "02_半導體封裝測試業_OSAT",
+    "company": "京元電子 KYEC (2449)",
+    "companyFolder": "京元電子_2449",
+    "name": "鍾允禎",
+    "enName": "Peter Chung",
+    "tier": 4,
+    "title": "企劃處 公共事務部 資深管理師 (Senior Administrator, Public Affairs Dep.)",
+    "phone": "+886-3-575-1888 ext.128231",
+    "mobile": "+886-937-862-218",
+    "fax": "",
+    "email": "ycchung@kyec.com.tw",
+    "address": "300 新竹市公道五路二段81號",
+    "files": [
+      "20261215_060334302_iOS.heic",
+      "20261215_060339857_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "02",
+    "industry": "二、半導體封裝測試業 (OSAT)",
+    "industryFolder": "02_半導體封裝測試業_OSAT",
+    "company": "矽品精密 SPIL",
+    "companyFolder": "矽品精密_SPIL",
+    "name": "王愉博 博士",
+    "enName": "Yu Po Wang, Ph.D.",
+    "tier": 2,
+    "title": "製造群 研發中心 前瞻產品應用處 資深處長 (Senior Director, Package Application Engineering Div.)",
+    "phone": "+886-4-2534-1525 ext.6999",
+    "mobile": "+886-972-760-596",
+    "fax": "+886-4-2535-5033",
+    "email": "ypwang@spil.com.tw",
+    "address": "42756 台中市潭子區中山路三段153號",
+    "files": [
+      "20261215_060949993_iOS.heic",
+      "20261215_060956852_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "03",
+    "industry": "三、半導體測試介面與探針卡業",
+    "industryFolder": "03_半導體測試介面與探針卡業",
+    "company": "旺矽科技 MPI (6223)",
+    "companyFolder": "旺矽科技_6223",
+    "name": "邱靖斐",
+    "enName": "Amanda Chiu",
+    "tier": 2,
+    "title": "發言人 (Spokesperson)",
+    "phone": "+886-3-555-1771 ext.8868",
+    "mobile": "",
+    "fax": "+886-3-551-6843",
+    "email": "amanda.chiu@mpi.com.tw",
+    "address": "302 新竹縣竹北市中和街155號",
+    "files": [
+      "20261215_060233760_iOS.heic",
+      "20261215_060240109_iOS.heic",
+      "20261215_061850455_iOS.heic",
+      "20261215_061855345_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "03",
+    "industry": "三、半導體測試介面與探針卡業",
+    "industryFolder": "03_半導體測試介面與探針卡業",
+    "company": "穎崴科技 WinWay (6515)",
+    "companyFolder": "穎崴科技_6515",
+    "name": "陳紹焜",
+    "enName": "Jason Chen",
+    "tier": 2,
+    "title": "全球業務營運中心 資深副總經理 (SVP, Global Sales & Operating Center)",
+    "phone": "+886-3-553-7632 ext.5203",
+    "mobile": "+886-988-218-678",
+    "fax": "+886-3-553-7498",
+    "email": "jason.chen@winwayglobal.com",
+    "address": "811646 高雄市楠梓區創意南路68號 / 302082 新竹縣竹北市台元街38號之3",
+    "files": [
+      "20261215_060249752_iOS.heic",
+      "20261215_060253545_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "03",
+    "industry": "三、半導體測試介面與探針卡業",
+    "industryFolder": "03_半導體測試介面與探針卡業",
+    "company": "中華精測 CHPT (6510)",
+    "companyFolder": "中華精測_6510",
+    "name": "黃水可",
+    "enName": "Scott",
+    "tier": 1,
+    "title": "總經理 (President)",
+    "phone": "+886-3-469-1234",
+    "mobile": "",
+    "fax": "+886-3-469-2511",
+    "email": "scott@chpt.com",
+    "address": "324 桃園市平鎮區工業三路12號",
+    "files": [
+      "20261215_060408651_iOS.heic",
+      "20261215_060418416_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "03",
+    "industry": "三、半導體測試介面與探針卡業",
+    "industryFolder": "03_半導體測試介面與探針卡業",
+    "company": "中華精測 CHPT (6510)",
+    "companyFolder": "中華精測_6510",
+    "name": "曾婷芝",
+    "enName": "Chili Tsang",
+    "tier": 4,
+    "title": "總經理室 (President's Office)",
+    "phone": "+886-3-469-1234 ext.1655",
+    "mobile": "+886-910-651-088",
+    "fax": "+886-3-469-2511",
+    "email": "chili@chpt.com",
+    "address": "324 桃園市平鎮區工業三路12號",
+    "files": [
+      "20261215_060431411_iOS.heic",
+      "20261215_060440725_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "03",
+    "industry": "三、半導體測試介面與探針卡業",
+    "industryFolder": "03_半導體測試介面與探針卡業",
+    "company": "日本マイクロニクス MJC (Micronics Japan, 6871)",
+    "companyFolder": "日本マイクロニクス_MJC",
+    "name": "柿澤 克也",
+    "enName": "Katsuya Kakizawa",
+    "tier": 4,
+    "title": "経営企画戦略本部 経営企画戦略部 シニアエキスパート (Senior Expert)",
+    "phone": "+81-422-21-2698",
+    "mobile": "+81-90-3041-4132",
+    "fax": "",
+    "email": "kakizawa@mjc.co.jp",
+    "address": "〒180-8508 東京都武蔵野市吉祥寺本町2-6-8",
+    "files": [
+      "20261215_061656888_iOS.heic",
+      "20261215_061702735_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "均華精密工業 GMM (6640)",
+    "companyFolder": "均華精密_6640",
+    "name": "林坤輝",
+    "enName": "Cougar Lin",
+    "tier": 1,
+    "title": "商務長 (Chief Business Officer)",
+    "phone": "+886-3-560-1222",
+    "mobile": "+886-963-089-896",
+    "fax": "+886-3-560-1292",
+    "email": "cougar@gmmcorp.com.tw",
+    "address": "302082 新竹縣竹北市台元一街8號7樓之9",
+    "files": [
+      "20261215_062019234_iOS.heic",
+      "20261215_062024286_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "翔名科技 Feedback Technology (8091)",
+    "companyFolder": "翔名科技_8091",
+    "name": "吳予彤",
+    "enName": "Jasmine Wu",
+    "tier": 2,
+    "title": "總經理室 特別助理／發言人 (Special Assistant & Spokesperson)",
+    "phone": "+886-3-538-4900",
+    "mobile": "",
+    "fax": "+886-3-539-0180",
+    "email": "jasmine@feedback.com.tw",
+    "address": "300060 新竹市香山區牛埔南路221號",
+    "files": [
+      "20261215_060526828_iOS.heic",
+      "20261215_060532694_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "惠特科技 FitTech (6706)",
+    "companyFolder": "惠特科技_6706",
+    "name": "許景翔",
+    "enName": "Shawn Hsu",
+    "tier": 2,
+    "title": "財務管理處 財務主管暨發言人 (Manager & Spokesman, Financial Management Div.)",
+    "phone": "+886-4-2350-2319 ext.183",
+    "mobile": "+886-933-816-706",
+    "fax": "+886-4-2350-4502",
+    "email": "shawn_hsu@fittech.com.tw",
+    "address": "407 台中市西屯區工業區工業35路3號",
+    "files": [
+      "20261215_060915984_iOS.heic",
+      "20261215_060920472_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "群翊工業 Group Up (6664)",
+    "companyFolder": "群翊工業_6664",
+    "name": "余添和",
+    "enName": "Bill Yu",
+    "tier": 2,
+    "title": "執行副總 (VP)",
+    "phone": "+886-3-485-3536",
+    "mobile": "+886-931-170-017 / +86-136-1621-9329",
+    "fax": "+886-3-485-6336",
+    "email": "bill.yu@gpline.com.tw",
+    "address": "台灣桃園市楊梅區和平路188號",
+    "files": [
+      "20261215_060931915_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "群翊工業 Group Up (6664)",
+    "companyFolder": "群翊工業_6664",
+    "name": "洪健庭",
+    "enName": "Ray Hung",
+    "tier": 3,
+    "title": "代理發言人(兼ESG小組) (Deputy Spokesperson)",
+    "phone": "+886-3-485-3536 ext.137",
+    "mobile": "+886-916-356-837",
+    "fax": "+886-3-485-6336",
+    "email": "ray.hung@gpline.com.tw",
+    "address": "台灣桃園市楊梅區和平路188號",
+    "files": [
+      "20261215_060941490_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "家登精密 Gudeng Precision (3680)",
+    "companyFolder": "家登精密_3680",
+    "name": "朱佳琳",
+    "enName": "Lynn Chu",
+    "tier": 2,
+    "title": "執行長室 發言人 (Spokesperson, CEO Office)",
+    "phone": "+886-2-2268-9141 ext.61007",
+    "mobile": "",
+    "fax": "+886-2-2269-1943",
+    "email": "lynn.chu@gudeng.com",
+    "address": "236043 新北市土城區中興路7號",
+    "files": [
+      "20261215_061946598_iOS.heic",
+      "20261215_061952813_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "ASMPT Japan",
+    "companyFolder": "ASMPT_Japan",
+    "name": "庄田 尚弘",
+    "enName": "Naohiro Shoda",
+    "tier": 2,
+    "title": "Corporate Consultant, Advanced Packaging Business Group",
+    "phone": "",
+    "mobile": "+81-80-1174-5203",
+    "fax": "",
+    "email": "naohiro.shoda.ext@asmpt.com",
+    "address": "〒190-0022 東京都立川市錦町1-7-18 立川エフビル5階",
+    "files": [
+      "20261215_061631912_iOS.heic",
+      "20261215_061640556_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "愛思強 AIXTRON",
+    "companyFolder": "愛思強_AIXTRON",
+    "name": "楊富祥 博士",
+    "enName": "Dr. Joe Yang",
+    "tier": 3,
+    "title": "資深製程經理 (Senior Process Manager)",
+    "phone": "+886-3-571-2678 ext.270",
+    "mobile": "+886-918-579-081",
+    "fax": "+886-3-571-2738",
+    "email": "j.yang@aixtron.com",
+    "address": "30070 新竹市東美路91巷3號6樓之1",
+    "files": [
+      "20261215_060905360_iOS.heic",
+      "20261215_060909063_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "東京精密 ACCRETECH (Tokyo Seimitsu, 7729)",
+    "companyFolder": "東京精密_ACCRETECH",
+    "name": "高嶋 直樹",
+    "enName": "Nash Takashima",
+    "tier": 3,
+    "title": "経営支援室 IRチームリーダー (IR Team Leader, Management Support Dept.)",
+    "phone": "+81-42-642-1742",
+    "mobile": "",
+    "fax": "+81-42-642-1798",
+    "email": "takashiman@accretech.com",
+    "address": "〒192-8515 東京都八王子市石川町2968-2",
+    "files": [
+      "20261215_061617184_iOS.heic",
+      "20261215_061621674_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "04",
+    "industry": "四、半導體與電子檢測及製程設備業",
+    "industryFolder": "04_半導體與電子檢測及製程設備業",
+    "company": "Advantest America, Inc.",
+    "companyFolder": "Advantest_America",
+    "name": "Ryusuke Semba",
+    "enName": "Ryusuke Semba",
+    "tier": 3,
+    "title": "Office Manager, IR Office",
+    "phone": "+1-408-239-6337",
+    "mobile": "",
+    "fax": "",
+    "email": "ryusuke.senba@advantest.com",
+    "address": "3061 Zanker Road, San Jose, CA 95134 USA",
+    "files": [
+      "20261215_061718108_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "嘉基科技 Lintes (6715)",
+    "companyFolder": "嘉基科技_6715",
+    "name": "羅偉仁",
+    "enName": "Max Lo",
+    "tier": 1,
+    "title": "總經理 (General Manager)",
+    "phone": "+886-2-8226-5880",
+    "mobile": "",
+    "fax": "+886-2-8226-5882",
+    "email": "max@lintestech.com",
+    "address": "23511 新北市中和區建一路166號12樓",
+    "files": [
+      "20261215_060714412_iOS.heic",
+      "20261215_060718872_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "嘉基科技 Lintes (6715)",
+    "companyFolder": "嘉基科技_6715",
+    "name": "王臻怡",
+    "enName": "Jenny Wang",
+    "tier": 1,
+    "title": "財務長暨代理發言人 (Chief Financial Officer & Deputy Spokesperson)",
+    "phone": "+886-2-8226-5880 ext.208",
+    "mobile": "",
+    "fax": "+886-2-8226-5882",
+    "email": "jenny.wang@lintestech.com",
+    "address": "23511 新北市中和區建一路166號12樓",
+    "files": [
+      "20261215_060724996_iOS.heic",
+      "20261215_060730774_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "可成科技 Catcher (2474)",
+    "companyFolder": "可成科技_2474",
+    "name": "巫俊毅",
+    "enName": "James Wu",
+    "tier": 2,
+    "title": "投資部／投資人關係部 副總經理 (VP, Investment & IR)",
+    "phone": "+886-2-2701-5900 ext.2800",
+    "mobile": "",
+    "fax": "+886-2-2701-9869",
+    "email": "james.wu2@catcher-group.com",
+    "address": "10682 台北市大安區敦化南路二段97號13樓",
+    "files": [
+      "20261215_060648746_iOS.heic",
+      "20261215_060653591_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "可成科技 Catcher (2474)",
+    "companyFolder": "可成科技_2474",
+    "name": "王彩",
+    "enName": "Teresa Wang",
+    "tier": 4,
+    "title": "投資人關係 (Investor Relations)",
+    "phone": "+886-2-2701-5900 ext.2812",
+    "mobile": "",
+    "fax": "+886-2-2701-9869",
+    "email": "teresa.wang@catcher-group.com",
+    "address": "106 台北市大安區敦化南路二段97號13樓",
+    "files": [
+      "20261215_060633378_iOS.heic",
+      "20261215_060638996_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "嘉澤端子工業 LOTES (3533)",
+    "companyFolder": "嘉澤端子_3533",
+    "name": "蔡明叡",
+    "enName": "Ray Tsai",
+    "tier": 2,
+    "title": "資深副總經理 (Senior Sales VP)",
+    "phone": "+886-2-2433-1110 ext.300",
+    "mobile": "+886-958-479-096",
+    "fax": "+886-2-2431-1187",
+    "email": "ray@lotestech.com",
+    "address": "204 基隆市安樂區武訓街15號",
+    "files": [
+      "20261215_060744310_iOS.heic",
+      "20261215_060750292_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "文曄科技 WT Microelectronics (3036)",
+    "companyFolder": "文曄科技_3036",
+    "name": "劉浩民",
+    "enName": "Ricky Liu",
+    "tier": 2,
+    "title": "投資人關係 代理發言人 (Investor Relations, Asst Spokesperson)",
+    "phone": "+886-2-8226-9088 ext.8500",
+    "mobile": "+886-975-060-820",
+    "fax": "+886-2-8226-9322",
+    "email": "ricky.liu@wtmec.com",
+    "address": "235 新北市中和區中正路738號14樓",
+    "files": [
+      "20261215_060801397_iOS.heic",
+      "20261215_060805858_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "貿聯控股 BizLink (3665)",
+    "companyFolder": "貿聯控股_3665",
+    "name": "王譯鋒",
+    "enName": "Mike Wang",
+    "tier": 3,
+    "title": "投資人關係資深經理 (Senior Manager, Investor Relations)",
+    "phone": "+886-2-8226-1000 ext.52663",
+    "mobile": "+886-988-881-620",
+    "fax": "",
+    "email": "mike_wang@bizlinktech.com",
+    "address": "235603 新北市中和區建一路186號3樓",
+    "files": [
+      "20261215_060543036_iOS.heic",
+      "20261215_060547991_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "同欣電子 Tong Hsing (6271)",
+    "companyFolder": "同欣電子_6271",
+    "name": "沈柏慶",
+    "enName": "Paking Shen",
+    "tier": 4,
+    "title": "總經理室 技術副經理 (Technical Deputy Manager, President Office)",
+    "phone": "+886-2-2679-0122 ext.1044",
+    "mobile": "+886-988-146-271",
+    "fax": "+886-2-2670-0122",
+    "email": "paking.shen@theil.com",
+    "address": "239018 新北市鶯歌區鶯桃路365巷55號",
+    "files": [
+      "20261215_060812727_iOS.heic",
+      "20261215_060818159_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "星旺國際投資 OSCAR Capital Investment",
+    "companyFolder": "星旺國際投資_OSCAR",
+    "name": "周東鴻",
+    "enName": "Justin Chou",
+    "tier": 2,
+    "title": "研究部 副總經理",
+    "phone": "",
+    "mobile": "+886-910-632-125",
+    "fax": "",
+    "email": "Justin1689@hotmail.com",
+    "address": "10492 台北市中山區八德路二段312巷17號2樓",
+    "files": [
+      "20261215_061104836_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "富邦人壽 Fubon Life Insurance",
+    "companyFolder": "富邦人壽_FubonLife",
+    "name": "廖彬傑",
+    "enName": "Rj Liao",
+    "tier": 4,
+    "title": "國外股權收益部 資深專案副理 (Senior Deputy Manager, Overseas Equity Dept.)",
+    "phone": "+886-2-8771-6699 ext.32549",
+    "mobile": "",
+    "fax": "+886-2-6606-7170",
+    "email": "rj.liao@fubon.com",
+    "address": "110064 台北市信義區松高路77號9樓",
+    "files": [
+      "20261215_061753794_iOS.heic",
+      "20261215_061759502_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "佐佑投資 International Chia Hsin Corp. (嘉新水泥企業團)",
+    "companyFolder": "佐佑投資_嘉新企業團",
+    "name": "蔡宏霖",
+    "enName": "Allen Tsai, CFA",
+    "tier": 4,
+    "title": "副理 (Assistant Manager)",
+    "phone": "+886-2-2541-2008 ext.13",
+    "mobile": "+886-987-463-668",
+    "fax": "+886-2-2523-6069",
+    "email": "allenhitsai@chcgroup.com.tw",
+    "address": "10449 台北市中山北路二段96號",
+    "files": [
+      "20261215_061832498_iOS.heic",
+      "20261215_061837040_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "台新綜合證券 Taishin Securities",
+    "companyFolder": "台新證券_Taishin",
+    "name": "劉修銘",
+    "enName": "Nat Liu, CFA",
+    "tier": 4,
+    "title": "投資銀行 資本市場事業處 業務副理 (Assistant Manager, Capital Market Div.)",
+    "phone": "+886-7-537-0755 ext.117",
+    "mobile": "+886-987-628-786",
+    "fax": "+886-7-536-9721",
+    "email": "nliu@tssco.com.tw",
+    "address": "806 高雄市前鎮區中山二路2號9樓之1",
+    "files": [
+      "20261215_061732220_iOS.heic",
+      "20261215_061743176_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "台北富邦商業銀行 Taipei Fubon Bank",
+    "companyFolder": "台北富邦銀行_FubonBank",
+    "name": "陳德萱",
+    "enName": "Daisy Chen",
+    "tier": 4,
+    "title": "金融交易處 股權投資科 襄理 (Assistant Manager, Financial Trading Dept.)",
+    "phone": "+886-2-2771-6699 ext.66055",
+    "mobile": "+886-920-556-356",
+    "fax": "",
+    "email": "daisy.th.chen@fubon.com",
+    "address": "10686 台北市大安區仁愛路四段169號15樓",
+    "files": [
+      "20261215_061812975_iOS.heic",
+      "20261215_061820061_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "國立陽明交通大學 NYCU",
+    "companyFolder": "國立陽明交通大學_NYCU",
+    "name": "陳冠能 博士",
+    "enName": "Kuan-Neng Chen, Ph.D.",
+    "tier": 1,
+    "title": "電子工程學系 講座教授／國際長／國際半導體產業學院 副院長 (IEEE Fellow)",
+    "phone": "+886-3-513-1558",
+    "mobile": "",
+    "fax": "",
+    "email": "knchen@mail.nctu.edu.tw",
+    "address": "300093 新竹市大學路1001號工程四館506室",
+    "files": [
+      "20261215_061111733_iOS.heic",
+      "20261215_061116358_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "國立陽明交通大學 NYCU",
+    "companyFolder": "國立陽明交通大學_NYCU",
+    "name": "陳智弘 博士",
+    "enName": "Jyehong Chen, Ph.D.",
+    "tier": 2,
+    "title": "光電工程學系 教授 (Professor, Dept. of Photonics)",
+    "phone": "+886-3-571-2121 ext.56312",
+    "mobile": "",
+    "fax": "",
+    "email": "jchen@nycu.edu.tw",
+    "address": "300093 新竹市大學路1001號田家炳大樓215A",
+    "files": [
+      "20261215_061136527_iOS.heic",
+      "20261215_061145550_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "國立臺灣大學 NTU",
+    "companyFolder": "國立臺灣大學_NTU",
+    "name": "石百達 博士",
+    "enName": "",
+    "tier": 2,
+    "title": "財務金融學系暨研究所 教授",
+    "phone": "+886-2-3366-1093",
+    "mobile": "+886-912-225-235",
+    "fax": "+886-2-3366-1093",
+    "email": "ptshih@ntu.edu.tw",
+    "address": "10617 台北市羅斯福路四段1號 管理學院",
+    "files": [
+      "20261215_061128064_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "PRISMARK PARTNERS LLC",
+    "companyFolder": "PRISMARK",
+    "name": "姜旭高 博士",
+    "enName": "Dr. Shiuh-Kao Chiang",
+    "tier": 1,
+    "title": "Managing Partner",
+    "phone": "+886-2-2577-9697 / (631)367-9187 (US)",
+    "mobile": "",
+    "fax": "+886-2-2570-1230",
+    "email": "skchiang@prismark.com",
+    "address": "105 台北市松山區光復北路96號8樓 / 130 Main St., Cold Spring Harbor, NY 11724 USA",
+    "files": [
+      "20261215_061208111_iOS.heic",
+      "20261215_061213626_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "工業技術研究院 ITRI",
+    "companyFolder": "工研院_ITRI",
+    "name": "王欽宏",
+    "enName": "WANG CHIN-HUNG",
+    "tier": 2,
+    "title": "電子與光電系統研究所 異質整合智能系統組 組長 (Division Director)",
+    "phone": "+886-3-591-2225",
+    "mobile": "",
+    "fax": "",
+    "email": "Jerry_Wang@itri.org.tw",
+    "address": "310401 新竹縣竹東鎮中興路四段195號14館168室",
+    "files": [
+      "20261215_061233618_iOS.heic",
+      "20261215_061240089_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "工業技術研究院 ITRI",
+    "companyFolder": "工研院_ITRI",
+    "name": "黃仲宏",
+    "enName": "Johnny Huang",
+    "tier": 3,
+    "title": "產科國際所 (ISTI) 機械與系統研究組 經理 (Manager)",
+    "phone": "+886-3-591-2486",
+    "mobile": "",
+    "fax": "",
+    "email": "JHuang@itri.org.tw",
+    "address": "31057 新竹縣竹東鎮中興路四段195號10館3樓302室",
+    "files": [
+      "20261215_061250488_iOS.heic",
+      "20261215_061258264_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "資策會 MIC (III)",
+    "companyFolder": "資策會MIC_III",
+    "name": "陳亭安",
+    "enName": "Christine Chen",
+    "tier": 3,
+    "title": "產業情報研究所 產業服務中心 資深業務經理 (Senior Sales Manager)",
+    "phone": "+886-2-6631-1302",
+    "mobile": "",
+    "fax": "+886-2-2732-1353",
+    "email": "cchris@iii.org.tw",
+    "address": "106 台北市敦化南路二段216號19樓",
+    "files": [
+      "20261215_061152696_iOS.heic",
+      "20261215_061159011_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "網資科技 AKOUSIST",
+    "companyFolder": "網資科技_AKOUSIST",
+    "name": "韓駿逸",
+    "enName": "Michael Han",
+    "tier": 1,
+    "title": "執行董事 (Executive Director)",
+    "phone": "",
+    "mobile": "+886-913-009-158",
+    "fax": "",
+    "email": "michael_han@akousist.com",
+    "address": "10545 台北市松山區復興北路231巷19-2號5樓",
+    "files": [
+      "20261215_061507584_iOS.heic",
+      "20261215_061514835_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "網資科技 AKOUSIST",
+    "companyFolder": "網資科技_AKOUSIST",
+    "name": "劉君怡",
+    "enName": "Jenny Liu",
+    "tier": 2,
+    "title": "事業發展部 總監 (Business Development Director)",
+    "phone": "",
+    "mobile": "+886-926-069-599",
+    "fax": "",
+    "email": "jenny_liu@akousist.com",
+    "address": "10545 台北市松山區復興北路231巷19-2號5樓",
+    "files": [
+      "20261215_061436424_iOS.heic",
+      "20261215_061441850_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "網資科技 AKOUSIST",
+    "companyFolder": "網資科技_AKOUSIST",
+    "name": "陳建良",
+    "enName": "Paul Chen",
+    "tier": 2,
+    "title": "新產品開發處 總監 (New Product Development Director)",
+    "phone": "",
+    "mobile": "",
+    "fax": "",
+    "email": "paul_chen@akousist.com",
+    "address": "10545 台北市松山區復興北路231巷19-2號5樓",
+    "files": [
+      "20261215_061451649_iOS.heic",
+      "20261215_061459666_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "廣達電腦 Quanta (2382)",
+    "companyFolder": "廣達電腦_2382",
+    "name": "許昭瑾",
+    "enName": "Carol Hsu",
+    "tier": 2,
+    "title": "總管理處 財務中心 法人投資關係處 副處長 (Director, IR Div.)",
+    "phone": "+886-3-327-2345 ext.18536",
+    "mobile": "",
+    "fax": "",
+    "email": "carol.hsu@quantatw.com",
+    "address": "33377 桃園市龜山區文化二路211號",
+    "files": [
+      "20261215_060845061_iOS.heic",
+      "20261215_060854530_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "廣達電腦 Quanta (2382)",
+    "companyFolder": "廣達電腦_2382",
+    "name": "邱珮倫",
+    "enName": "Alai Chiu",
+    "tier": 3,
+    "title": "總管理處 財務中心 法人投資關係處 專案經理 (Program Manager, IR Div.)",
+    "phone": "+886-3-327-2345 ext.15028",
+    "mobile": "",
+    "fax": "",
+    "email": "alai.chiu@quantatw.com",
+    "address": "33377 桃園市龜山區文化二路211號",
+    "files": [
+      "20261215_060831284_iOS.heic",
+      "20261215_060836360_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "台灣微軟 Microsoft Taiwan",
+    "companyFolder": "台灣微軟_Microsoft",
+    "name": "江孟鴻",
+    "enName": "John Chiang",
+    "tier": 2,
+    "title": "專家技術部 雲端技術顧問 協理 (Azure Data & AI Specialist)",
+    "phone": "+886-2-3725-3559",
+    "mobile": "",
+    "fax": "+886-2-3725-3999",
+    "email": "jochiang@microsoft.com",
+    "address": "110419 台北市信義區忠孝東路五段68號18樓",
+    "files": [
+      "20261215_061310835_iOS.heic",
+      "20261215_061316630_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "台灣微軟 Microsoft Taiwan",
+    "companyFolder": "台灣微軟_Microsoft",
+    "name": "宋明遠",
+    "enName": "Isaac Song",
+    "tier": 2,
+    "title": "專家技術部 資深企業應用業務協理 (Sr. Solution Specialist)",
+    "phone": "+886-2-3725-3560",
+    "mobile": "+886-935-278-636",
+    "fax": "+886-2-3725-3999",
+    "email": "isaacso@microsoft.com",
+    "address": "11065 台北市信義區忠孝東路五段68號18樓",
+    "files": [
+      "20261215_061407391_iOS.heic",
+      "20261215_061412692_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "台灣微軟 Microsoft Taiwan",
+    "companyFolder": "台灣微軟_Microsoft",
+    "name": "李傑偉",
+    "enName": "Chieh Wei Jerry Li",
+    "tier": 3,
+    "title": "客戶成功事業群 資深雲端架構顧問 (Senior Cloud Solution Architect)",
+    "phone": "+886-2-3725-3807",
+    "mobile": "",
+    "fax": "+886-2-3725-3999",
+    "email": "jerrylee@microsoft.com",
+    "address": "11065 台北市信義區忠孝東路五段68號18樓",
+    "files": [
+      "20261215_061324364_iOS.heic",
+      "20261215_061329732_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "台灣微軟 Microsoft Taiwan",
+    "companyFolder": "台灣微軟_Microsoft",
+    "name": "劉家良",
+    "enName": "Raymond Liu",
+    "tier": 3,
+    "title": "大型企業商務事業群 金融事業部 技術推廣 資深經理 (Account Technology Strategist)",
+    "phone": "+886-2-3725-3744",
+    "mobile": "+886-963-352-221",
+    "fax": "+886-2-3725-3999",
+    "email": "raymoli@microsoft.com",
+    "address": "11065 台北市信義區忠孝東路五段68號18樓",
+    "files": [
+      "20261215_061354552_iOS.heic",
+      "20261215_061358755_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "台灣微軟 Microsoft Taiwan",
+    "companyFolder": "台灣微軟_Microsoft",
+    "name": "尹語婕",
+    "enName": "Vanessa Yin",
+    "tier": 4,
+    "title": "大型企業商務事業群 Account Executive (Manpower 駐台灣微軟)",
+    "phone": "+886-2-3725-3325",
+    "mobile": "+886-909-721-142",
+    "fax": "",
+    "email": "v-vayin@microsoft.com",
+    "address": "11065 台北市信義區忠孝東路五段68號18樓",
+    "files": [
+      "20261215_061337341_iOS.heic",
+      "20261215_061343378_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "Datasection Inc. (データセクション株式会社, 3905)",
+    "companyFolder": "Datasection_3905",
+    "name": "椿 雄一郎",
+    "enName": "Yuichiro Tsubaki",
+    "tier": 2,
+    "title": "経営企画部 シニアアドバイザー (Senior Advisor, Corporate Planning Dept.)",
+    "phone": "+81-3-6427-2565",
+    "mobile": "+81-50-3649-0846",
+    "fax": "+81-3-6427-2566",
+    "email": "yuichiro.tsubaki@datasection.co.jp",
+    "address": "〒141-0031 東京都品川区西五反田 1-3-8 五反田 PLACE 8F",
+    "files": [
+      "20261215_061542308_iOS.heic",
+      "20261215_061608133_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "勤誠興業 Chenbro (8210)",
+    "companyFolder": "勤誠興業_8210",
+    "name": "蔡沛穎",
+    "enName": "Peggy Tsai",
+    "tier": 3,
+    "title": "執行長專案辦公室 投資人關係經理 (IR Manager, CEO Office)",
+    "phone": "+886-2-8226-5500 ext.226",
+    "mobile": "",
+    "fax": "+886-2-8226-5392",
+    "email": "peggytsai@chenbro.com",
+    "address": "242030 新北市新莊區中原路558號19樓",
+    "files": [
+      "20261215_060700169_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "12",
+    "industry": "十二、AI 伺服器、系統代工與工業電腦業 (AI Server & IPC)",
+    "industryFolder": "12_AI伺服器與系統代工及工業電腦業",
+    "company": "技嘉科技 GIGABYTE (2376)",
+    "companyFolder": "技嘉科技_2376",
+    "name": "蘇菁美",
+    "enName": "Ella Su",
+    "tier": 4,
+    "title": "總經理室 集團發言室 專案副理 (Assistant Project Manager, Corporate Communications Room)",
+    "phone": "+886-2-8912-4000 ext.4255",
+    "mobile": "",
+    "fax": "",
+    "email": "ella.su@gigabyte.com",
+    "address": "23144 新北市新店區寶強路6號",
+    "files": [
+      "20261215_060519685_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "澤米科技 Vactronics (6742)",
+    "companyFolder": "澤米科技_6742",
+    "name": "何昆年",
+    "enName": "K. N. Ho",
+    "tier": 1,
+    "title": "董事長室 董事長暨總經理 (Chairman & President)",
+    "phone": "+886-37-586396",
+    "mobile": "",
+    "fax": "+886-37-586400",
+    "email": "invest@vactronics.com.tw",
+    "address": "350 苗栗縣竹南鎮和興路330號",
+    "files": [
+      "20261215_060616444_iOS.heic",
+      "20261215_060622270_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "13",
+    "industry": "十三、晶圓代工、面板與光電顯示業 (Foundry & Optoelectronics)",
+    "industryFolder": "13_晶圓代工與光電面板業",
+    "company": "台積電 TSMC (2330)",
+    "companyFolder": "台積電_2330",
+    "name": "潘齊賢",
+    "enName": "Kevin Pan, CFA",
+    "tier": 3,
+    "title": "法人關係處 資深經理 (Senior IR Manager, Investor Relations Div.)",
+    "phone": "+886-3-563-6688 ext.7122086",
+    "mobile": "",
+    "fax": "",
+    "email": "kevin_pan@tsmc.com",
+    "address": "300096 新竹科學園區力行六路8號",
+    "files": [
+      "20261215_061026050_iOS.heic",
+      "20261215_061030971_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "14",
+    "industry": "十四、生技光學與航運其他產業 (Optics, Aviation & Others)",
+    "industryFolder": "14_生技光學與航運其他業",
+    "company": "智伸科技 GLOBAL PMX (4551)",
+    "companyFolder": "智伸科技_4551",
+    "name": "林慈青",
+    "enName": "Maggie Lin",
+    "tier": 1,
+    "title": "總經理 (CEO)",
+    "phone": "",
+    "mobile": "",
+    "fax": "",
+    "email": "Maggie_lin@global.com.tw",
+    "address": "221 新北市汐止區新台五路一段102號16樓",
+    "files": [
+      "20261215_060601662_iOS.heic"
+    ]
+  }
+];
+  batch8Contacts.forEach(item => {
+    const exists = cardsData.some(c => c.companyFolder === item.companyFolder && c.name === item.name);
+    if (!exists) {
+      cardsData.push(item);
+    }
+  });
+
   const totalIndustries = typeof INDUSTRIES !== "undefined" ? INDUSTRIES.length : 9;
   const totalCompanies = new Set(cardsData.map(c => c.industryFolder + "/" + c.companyFolder)).size;
   const totalContacts = cardsData.length;
@@ -1576,7 +2681,9 @@ INDUSTRIES.push({ id: "10", name: "十、記憶體與儲存模組業 (Memory & S
     "address": "23678 新北市土城區中央路四段2號9樓",
     "files": [
       "20261116_082225529_iOS.heic",
-      "20261116_082229996_iOS.heic"
+      "20261116_082229996_iOS.heic",
+      "20261215_061929159_iOS.heic",
+      "20261215_061934603_iOS.heic"
     ]
   },
   {
@@ -2261,7 +3368,9 @@ INDUSTRIES.push({ id: "10", name: "十、記憶體與儲存模組業 (Memory & S
     "address": "114057 台北市內湖區行善路355號9樓",
     "files": [
       "20261116_083311887_iOS.heic",
-      "20261116_083332416_iOS.heic"
+      "20261116_083332416_iOS.heic",
+      "20261215_061044312_iOS.heic",
+      "20261215_061050429_iOS.heic"
     ]
   },
   {
