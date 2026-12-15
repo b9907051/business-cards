@@ -138,6 +138,7 @@ const _dummyEl = () => ({{
   removeEventListener: () => {{}},
   appendChild: () => {{}},
   setAttribute: () => {{}},
+  getAttribute: () => "",
   querySelector: () => null,
   querySelectorAll: () => [],
   classList: {{ add: () => {{}}, remove: () => {{}}, toggle: () => {{}}, contains: () => false }},
@@ -155,7 +156,7 @@ const document = {{
   createElement: _dummyEl,
   addEventListener: () => {{}}
 }};
-const window = {{ addEventListener: () => {{}} }};
+const window = {{ addEventListener: () => {{}}, scrollY: 0, scrollTo: () => {{}} }};
 {scripts[-1]}
 {b3_txt}
 const _stats = JSON.stringify({{

@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>名片總覽與分類索 引｜產業別 ▸ 公司別 ▸ 職階</title><script src="batch3.js" defer></script>
+  <title>名片總覽與分類索引｜供應鏈上中下游 ▸ 金融機構 ▸ 學研智庫</title>
+  <script src="batch3.js" defer></script>
   <style>
     :root {
       --bg: #f4f6fb;
@@ -17,7 +18,12 @@
       --primary: #1e40af;
       --primary-light: #eff6ff;
       --primary-border: #bfdbfe;
-      --accent: #0284c7;
+      --finance: #0f766e;
+      --finance-light: #f0fdfa;
+      --finance-border: #99f6e4;
+      --research: #6d28d9;
+      --research-light: #f5f3ff;
+      --research-border: #ddd6fe;
       --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
       --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
       --radius-lg: 14px;
@@ -36,19 +42,19 @@
       background-color: var(--bg);
       color: var(--text-main);
       line-height: 1.55;
-      padding-bottom: 60px;
+      padding-bottom: 80px;
     }
 
     /* Header Banner */
     .hero {
       background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
       color: #ffffff;
-      padding: 36px 24px 32px;
+      padding: 32px 24px 28px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     }
 
     .hero-inner {
-      max-width: 1280px;
+      max-width: 1320px;
       margin: 0 auto;
     }
 
@@ -71,20 +77,20 @@
       font-weight: 600;
       padding: 5px 12px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .hero h1 {
-      font-size: 28px;
+      font-size: 27px;
       font-weight: 800;
       letter-spacing: -0.02em;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .hero-subtitle {
       color: #cbd5e1;
-      font-size: 15px;
-      max-width: 820px;
+      font-size: 14.5px;
+      max-width: 860px;
     }
 
     .hero-actions {
@@ -101,8 +107,8 @@
       background: #ffffff;
       color: #0f172a;
       font-weight: 700;
-      font-size: 14px;
-      padding: 10px 18px;
+      font-size: 13.5px;
+      padding: 10px 16px;
       border-radius: var(--radius-md);
       text-decoration: none;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
@@ -117,53 +123,142 @@
     /* KPI Summary Bar */
     .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 14px;
-      margin-top: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin-top: 22px;
     }
 
     .kpi-card {
       background: rgba(255, 255, 255, 0.1);
       border: 1px solid rgba(255, 255, 255, 0.18);
       border-radius: var(--radius-md);
-      padding: 14px 18px;
+      padding: 13px 16px;
       backdrop-filter: blur(6px);
     }
 
     .kpi-value {
-      font-size: 24px;
+      font-size: 23px;
       font-weight: 800;
       color: #ffffff;
       line-height: 1.2;
     }
 
     .kpi-label {
-      font-size: 13px;
+      font-size: 12.5px;
       color: #cbd5e1;
-      margin-top: 4px;
+      margin-top: 3px;
     }
 
-    /* Controls Container */
+    /* Main Container */
     .container {
-      max-width: 1280px;
+      max-width: 1320px;
       margin: 0 auto;
-      padding: 24px 20px 0;
+      padding: 20px 20px 0;
     }
 
+    /* Top Segment Tabs */
+    .segment-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 820px) {
+      .segment-tabs {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .seg-tab {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      cursor: pointer;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      transition: all 0.15s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .seg-tab:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    .seg-tab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .seg-tab-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .seg-tab-count {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: var(--text-secondary);
+    }
+
+    .seg-tab-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .seg-tab.active[data-seg="ALL"] {
+      background: #0f172a;
+      border-color: #0f172a;
+    }
+    .seg-tab.active[data-seg="industry"] {
+      background: var(--primary);
+      border-color: var(--primary);
+    }
+    .seg-tab.active[data-seg="finance"] {
+      background: var(--finance);
+      border-color: var(--finance);
+    }
+    .seg-tab.active[data-seg="research"] {
+      background: var(--research);
+      border-color: var(--research);
+    }
+    .seg-tab.active .seg-tab-title,
+    .seg-tab.active .seg-tab-desc {
+      color: #ffffff;
+    }
+    .seg-tab.active .seg-tab-desc {
+      opacity: 0.85;
+    }
+    .seg-tab.active .seg-tab-count {
+      background: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+
+    /* Controls Toolbar */
     .toolbar {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 18px 20px;
+      padding: 16px 18px;
       box-shadow: var(--shadow-sm);
       display: grid;
-      grid-template-columns: 1.5fr 1.2fr 1fr auto;
-      gap: 14px;
-      align-items: center;
-      margin-bottom: 20px;
+      grid-template-columns: 1.5fr 1.15fr 0.95fr 0.95fr auto;
+      gap: 12px;
+      align-items: end;
+      margin-bottom: 14px;
     }
 
-    @media (max-width: 960px) {
+    @media (max-width: 1120px) {
       .toolbar {
         grid-template-columns: 1fr 1fr;
       }
@@ -182,18 +277,17 @@
     }
 
     .control-label {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       color: var(--text-secondary);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
     }
 
     .input-field,
     .select-field {
       width: 100%;
-      padding: 10px 12px;
-      font-size: 14px;
+      padding: 9px 11px;
+      font-size: 13.5px;
       border: 1px solid var(--border-strong);
       border-radius: var(--radius-sm);
       background-color: var(--surface);
@@ -214,7 +308,6 @@
       border: 1px solid var(--border-strong);
       border-radius: var(--radius-sm);
       padding: 3px;
-      margin-top: 19px;
     }
 
     .view-btn {
@@ -223,7 +316,7 @@
       color: var(--text-secondary);
       font-size: 13px;
       font-weight: 600;
-      padding: 7px 12px;
+      padding: 7px 11px;
       border-radius: 4px;
       cursor: pointer;
       transition: all 0.15s ease;
@@ -235,21 +328,93 @@
       color: #ffffff;
     }
 
-    /* Quick Industry Pills */
-    .industry-nav {
+    /* Quick Filter Row */
+    .quick-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .quick-chips {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .quick-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-right: 2px;
+    }
+
+    .q-chip {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .q-chip:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .q-chip.active {
+      background: #1e293b;
+      border-color: #1e293b;
+      color: #ffffff;
+    }
+
+    .action-btns {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 22px;
+      align-items: center;
+    }
+
+    .btn-tool {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn-tool:hover {
+      background: var(--primary-light);
+      border-color: var(--primary-border);
+      color: var(--primary);
+    }
+
+    /* Quick Sub-Category Pills */
+    .industry-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 18px;
     }
 
     .ind-pill {
       border: 1px solid var(--border-strong);
       background: var(--surface);
       color: var(--text-secondary);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
-      padding: 7px 14px;
+      padding: 6px 12px;
       border-radius: 999px;
       cursor: pointer;
       transition: all 0.15s ease;
@@ -270,19 +435,36 @@
       color: #ffffff;
     }
 
+    .ind-pill.seg-finance.active {
+      background: var(--finance);
+      border-color: var(--finance);
+    }
+
+    .ind-pill.seg-research.active {
+      background: var(--research);
+      border-color: var(--research);
+    }
+
+    .stage-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
     .ind-count {
       font-size: 11px;
-      padding: 1px 7px;
+      padding: 1px 6px;
       border-radius: 999px;
       background: rgba(15, 23, 42, 0.08);
       color: inherit;
     }
 
     .ind-pill.active .ind-count {
-      background: rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.24);
     }
 
-    /* Status bar */
+    /* Status Bar */
     .status-bar {
       display: flex;
       justify-content: space-between;
@@ -290,32 +472,79 @@
       flex-wrap: wrap;
       gap: 10px;
       margin-bottom: 16px;
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--text-secondary);
     }
 
-    .btn-reset {
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      color: var(--text-secondary);
+    .shortcut-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .kbd {
+      display: inline-block;
+      padding: 1px 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      background: #e2e8f0;
+      color: #334155;
+      border-radius: 4px;
+    }
+
+    /* Major Segment Group Banner (shown in ALL mode) */
+    .segment-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      margin: 26px 0 14px;
+      font-weight: 800;
+    }
+
+    .segment-banner:first-child {
+      margin-top: 4px;
+    }
+
+    .segment-banner.seg-industry {
+      background: #eff6ff;
+      border-left: 5px solid #1e40af;
+      color: #1e3a8a;
+    }
+
+    .segment-banner.seg-finance {
+      background: #f0fdfa;
+      border-left: 5px solid #0f766e;
+      color: #115e59;
+    }
+
+    .segment-banner.seg-research {
+      background: #f5f3ff;
+      border-left: 5px solid #6d28d9;
+      color: #5b21b6;
+    }
+
+    .segment-banner-title {
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .segment-banner-meta {
       font-size: 13px;
-      font-weight: 600;
-      padding: 5px 12px;
-      border-radius: var(--radius-sm);
-      cursor: pointer;
+      font-weight: 700;
+      opacity: 0.85;
     }
 
-    .btn-reset:hover {
-      background: var(--surface-alt);
-      color: var(--text-main);
-    }
-
-    /* Industry Section (Hierarchical View) */
+    /* Industry Section (Collapsible) */
     .industry-section {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      margin-bottom: 28px;
+      margin-bottom: 22px;
       box-shadow: var(--shadow-sm);
       overflow: hidden;
     }
@@ -323,47 +552,74 @@
     .industry-header {
       background: linear-gradient(90deg, #0f172a 0%, #1e293b 100%);
       color: #ffffff;
-      padding: 16px 22px;
+      padding: 14px 20px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 12px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .industry-header.seg-finance {
+      background: linear-gradient(90deg, #134e4a 0%, #0f766e 100%);
+    }
+
+    .industry-header.seg-research {
+      background: linear-gradient(90deg, #4c1d95 0%, #6d28d9 100%);
     }
 
     .industry-title-wrap {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       flex-wrap: wrap;
     }
 
-    .industry-folder-tag {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    .collapse-arrow {
       font-size: 12px;
-      background: rgba(56, 189, 248, 0.18);
-      color: #7dd3fc;
-      border: 1px solid rgba(56, 189, 248, 0.35);
+      opacity: 0.8;
+      transition: transform 0.2s ease;
+      display: inline-block;
+      width: 16px;
+      text-align: center;
+    }
+
+    .industry-section.collapsed .collapse-arrow {
+      transform: rotate(-90deg);
+    }
+
+    .industry-section.collapsed .company-list {
+      display: none;
+    }
+
+    .stage-badge {
+      font-size: 11.5px;
+      font-weight: 700;
       padding: 3px 9px;
-      border-radius: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #e0f2fe;
+      border: 1px solid rgba(255, 255, 255, 0.28);
     }
 
     .industry-title {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 800;
     }
 
     .industry-meta {
       font-size: 13px;
-      color: #cbd5e1;
+      color: #e2e8f0;
       font-weight: 600;
     }
 
     .company-list {
-      padding: 18px 22px;
+      padding: 16px 20px;
       display: flex;
       flex-direction: column;
-      gap: 20px;
+      gap: 16px;
     }
 
     .company-block {
@@ -375,7 +631,7 @@
 
     .company-header {
       background: #f1f5f9;
-      padding: 12px 16px;
+      padding: 11px 16px;
       border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
@@ -387,22 +643,22 @@
     .company-title-area {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       flex-wrap: wrap;
     }
 
     .company-name {
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 800;
       color: var(--text-main);
     }
 
     .company-folder-badge {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 12px;
+      font-size: 11.5px;
       background: #e2e8f0;
       color: #334155;
-      padding: 2px 8px;
+      padding: 2px 7px;
       border-radius: 5px;
     }
 
@@ -424,9 +680,9 @@
 
     /* Contact Cards Grid */
     .cards-grid {
-      padding: 16px;
+      padding: 14px;
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
       gap: 14px;
     }
 
@@ -440,12 +696,12 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 16px;
+      padding: 15px;
       box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 12px;
+      gap: 11px;
       transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
     }
 
@@ -463,80 +719,115 @@
     }
 
     .person-name {
-      font-size: 17px;
+      font-size: 16.5px;
       font-weight: 800;
       color: var(--text-main);
     }
 
     .person-en {
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       color: var(--text-muted);
-      margin-left: 6px;
+      margin-left: 5px;
     }
 
     .person-role {
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 600;
       color: #1e3a8a;
-      margin-top: 4px;
+      margin-top: 3px;
     }
 
     .flat-context {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       color: var(--text-muted);
       margin-bottom: 4px;
+    }
+
+    .ir-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fde68a;
+      margin-left: 5px;
+      vertical-align: middle;
     }
 
     /* Tier Badges */
     .tier-badge {
       font-size: 11px;
       font-weight: 800;
-      padding: 3px 9px;
+      padding: 3px 8px;
       border-radius: 999px;
       white-space: nowrap;
       flex-shrink: 0;
     }
 
-    .tier-1 {
-      background: #fef2f2;
-      color: #b91c1c;
-      border: 1px solid #fecaca;
+    .tier-1 { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+    .tier-2 { background: #fff7ed; color: #c2410c; border: 1px solid #fed7aa; }
+    .tier-3 { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+    .tier-4 { background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }
+    .tier-5 { background: #f8fafc; color: #475569; border: 1px solid #cbd5e1; }
+
+    /* Contact Info Block */
+    .info-block {
+      margin-top: 9px;
+      font-size: 12.8px;
+      color: #334155;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
     }
 
-    .tier-2 {
-      background: #fff7ed;
-      color: #c2410c;
-      border: 1px solid #fed7aa;
-    }
-
-    .tier-3 {
-      background: #eff6ff;
+    .info-block a {
       color: #1d4ed8;
-      border: 1px solid #bfdbfe;
+      text-decoration: none;
     }
 
-    .tier-4 {
-      background: #f0fdf4;
-      color: #15803d;
-      border: 1px solid #bbf7d0;
+    .info-block a:hover {
+      text-decoration: underline;
     }
 
-    .tier-5 {
-      background: #f8fafc;
-      color: #475569;
-      border: 1px solid #cbd5e1;
+    /* Card Quick Actions */
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 8px;
+      border-top: 1px solid #f1f5f9;
+    }
+
+    .btn-mini {
+      border: 1px solid var(--border-strong);
+      background: var(--surface-alt);
+      color: var(--text-secondary);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+
+    .btn-mini:hover {
+      background: var(--primary-light);
+      border-color: var(--primary-border);
+      color: var(--primary);
     }
 
     /* File Metadata Footer */
     .card-files {
       border-top: 1px dashed var(--border);
-      padding-top: 10px;
+      padding-top: 8px;
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      font-size: 12px;
+      gap: 5px;
+      font-size: 11.5px;
     }
 
     .file-row {
@@ -549,13 +840,18 @@
 
     .file-tag {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 11.5px;
+      font-size: 11px;
       background: #f1f5f9;
-      color: #334155;
+      color: #1e40af;
+      text-decoration: none;
       padding: 2px 7px;
       border-radius: 4px;
       border: 1px solid #e2e8f0;
       word-break: break-all;
+    }
+
+    .file-tag:hover {
+      background: #dbeafe;
     }
 
     .empty-state {
@@ -568,12 +864,66 @@
     }
 
     .footer-note {
-      max-width: 1280px;
+      max-width: 1320px;
       margin: 32px auto 0;
       padding: 0 20px;
       font-size: 13px;
       color: var(--text-muted);
       text-align: center;
+    }
+
+    /* Floating Back to Top */
+    .back-to-top {
+      position: fixed;
+      right: 22px;
+      bottom: 24px;
+      background: #0f172a;
+      color: #ffffff;
+      border: none;
+      border-radius: 999px;
+      padding: 10px 15px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 90;
+    }
+
+    .back-to-top.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .back-to-top:hover {
+      background: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translateX(-50%) translateY(16px);
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
     }
   </style>
 </head>
@@ -583,11 +933,10 @@
     <div class="hero-inner">
       <div class="hero-top">
         <div>
-          <div class="hero-badge">OneDrive 雲端名片庫同步索引 · 100% 真實名片 OCR 建檔</div>
+          <div class="hero-badge">OneDrive 雲端名片庫同步索引 · 供應鏈上中下游 × 金融機構 × 學研智庫</div>
           <h1>名片總覽與分類索引</h1>
           <p class="hero-subtitle">
-            依「產業別 ▸ 公司別 ▸ 職階高低（Tier 1 決策層至 Tier 5 工程師／研究員）」結構化歸檔 ·
-           涵蓋 9 大產業類別 · 63 家企業與金融機構 · 109 位真實聯絡人 (共 233 張照片)
+            載入最新名片資料中...
           </p>
         </div>
         <div class="hero-actions">
@@ -599,19 +948,19 @@
 
       <div class="kpi-grid">
         <div class="kpi-card">
-          <div class="kpi-value" id="kpiIndustries">8</div>
-          <div class="kpi-label">產業主分類資料夾 (01–08)</div>
+          <div class="kpi-value" id="kpiIndustries">15</div>
+          <div class="kpi-label" id="kpiIndustriesLabel">3 大族群 · 15 個子分類</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-value" id="kpiCompanies">41</div>
+          <div class="kpi-value" id="kpiCompanies">-</div>
           <div class="kpi-label">企業與研究／金融機構</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-value" id="kpiContacts">66</div>
+          <div class="kpi-value" id="kpiContacts">-</div>
           <div class="kpi-label">真實名片聯絡人</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-value" id="kpiPhotos">127</div>
+          <div class="kpi-value" id="kpiPhotos">-</div>
           <div class="kpi-label">已歸檔 .heic 名片影像檔</div>
         </div>
       </div>
@@ -619,55 +968,116 @@
   </header>
 
   <main class="container">
+    <!-- Top Segment Tabs -->
+    <section class="segment-tabs" id="segmentTabs" aria-label="三大族群切換">
+      <button type="button" class="seg-tab active" data-seg="ALL">
+        <div class="seg-tab-top">
+          <span class="seg-tab-title">全部名片</span>
+          <span class="seg-tab-count" id="segCountAll">0</span>
+        </div>
+        <span class="seg-tab-desc">產業界 ▸ 金融機構 ▸ 學研智庫 分區瀏覽</span>
+      </button>
+      <button type="button" class="seg-tab" data-seg="industry">
+        <div class="seg-tab-top">
+          <span class="seg-tab-title">產業界・供應鏈</span>
+          <span class="seg-tab-count" id="segCountIndustry">0</span>
+        </div>
+        <span class="seg-tab-desc">依上游設備材料 ▸ 中游晶圓封測 ▸ 下游系統</span>
+      </button>
+      <button type="button" class="seg-tab" data-seg="finance">
+        <div class="seg-tab-top">
+          <span class="seg-tab-title">金融機構</span>
+          <span class="seg-tab-count" id="segCountFinance">0</span>
+        </div>
+        <span class="seg-tab-desc">Buy-Side（投信／壽險）與 Sell-Side（證券／投行）</span>
+      </button>
+      <button type="button" class="seg-tab" data-seg="research">
+        <div class="seg-tab-top">
+          <span class="seg-tab-title">學研與產業智庫</span>
+          <span class="seg-tab-count" id="segCountResearch">0</span>
+        </div>
+        <span class="seg-tab-desc">大學教授、工研院、資策會 MIC、TrendForce</span>
+      </button>
+    </section>
+
+    <!-- Search & Filter Toolbar -->
     <section class="toolbar" aria-label="搜尋與篩選工具列">
       <div class="control-group">
-        <label class="control-label" for="searchInput">關鍵字搜尋（姓名 / 英文名 / 公司 / 代號 / 職稱 / 檔名）</label>
+        <label class="control-label" for="searchInput">關鍵字搜尋（姓名 / 英文名 / 公司 / 代號 / 職稱 / Email / 檔名）</label>
         <input
           id="searchInput"
           class="input-field"
           type="search"
-          placeholder="例如：日月光、Invesco、TrendForce、IR、總經理、0852..."
+          placeholder="例如：台積電、2330、Invesco、IR、處長、總經理..."
         />
       </div>
 
       <div class="control-group">
-        <label class="control-label" for="industrySelect">產業別篩選</label>
+        <label class="control-label" for="industrySelect">子產業／機構分類</label>
         <select id="industrySelect" class="select-field">
-          <option value="ALL">所有產業類別 (8 大類)</option>
+          <option value="ALL">所有子分類</option>
         </select>
       </div>
 
       <div class="control-group">
         <label class="control-label" for="tierSelect">職階 (Tier) 篩選</label>
         <select id="tierSelect" class="select-field">
-          <option value="ALL">所有職階 (Tier 1 – Tier 5)</option>
-          <option value="1">Tier 1 · 最高決策層 (董事長/總經理/C-Level)</option>
-          <option value="2">Tier 2 · 高階主管 (副總/處長/協理/室長)</option>
+          <option value="ALL">所有職階 (Tier 1 – 5)</option>
+          <option value="1">Tier 1 · 最高決策層</option>
+          <option value="2">Tier 2 · 高階主管 (副總/處長/協理)</option>
           <option value="3">Tier 3 · 中階主管 (經理/部長/副處長)</option>
-          <option value="4">Tier 4 · 副理 / 襄理 / 主任 / 資深人員</option>
+          <option value="4">Tier 4 · 副理 / 襄理 / 主任 / 資深</option>
           <option value="5">Tier 5 · 工程師 / 專員 / 研究員</option>
         </select>
       </div>
 
+      <div class="control-group">
+        <label class="control-label" for="sortSelect">公司排序方式</label>
+        <select id="sortSelect" class="select-field">
+          <option value="contacts_desc">聯絡人數（多 → 少）</option>
+          <option value="tier_asc">最高職階優先（Tier 1 置頂）</option>
+          <option value="ticker_asc">股票代號／公司名稱排序</option>
+        </select>
+      </div>
+
       <div class="view-toggle" role="group" aria-label="檢視模式切換">
-        <button type="button" class="view-btn active" id="btnHierarchyView">階層分組檢視</button>
-        <button type="button" class="view-btn" id="btnFlatView">卡片網格檢視</button>
+        <button type="button" class="view-btn active" id="btnHierarchyView">階層分組</button>
+        <button type="button" class="view-btn" id="btnFlatView">卡片網格</button>
       </div>
     </section>
 
-    <nav class="industry-nav" id="industryPills" aria-label="產業快速切換"></nav>
+    <!-- Quick Filters & Utility Actions -->
+    <div class="quick-bar">
+      <div class="quick-chips" id="quickChips">
+        <span class="quick-label">快速篩選：</span>
+        <button type="button" class="q-chip" data-filter="ir">IR / 發言人 / 財務</button>
+        <button type="button" class="q-chip" data-filter="exec">高層決策 (Tier 1–2)</button>
+        <button type="button" class="q-chip" data-filter="email">有 Email</button>
+        <button type="button" class="q-chip" data-filter="mobile">有手機號碼</button>
+      </div>
+      <div class="action-btns">
+        <button type="button" class="btn-tool" id="btnToggleCollapse">收合全部產業</button>
+        <button type="button" class="btn-tool" id="btnExportCsv">匯出篩選結果 (CSV)</button>
+        <button type="button" class="btn-tool" id="btnReset">重設篩選</button>
+      </div>
+    </div>
+
+    <nav class="industry-nav" id="industryPills" aria-label="子分類快速切換"></nav>
 
     <div class="status-bar">
-      <div id="resultSummary">顯示全部 66 位聯絡人（共 41 家機構）</div>
-      <button type="button" class="btn-reset" id="btnReset">重設所有篩選條件</button>
+      <div id="resultSummary">載入中...</div>
+      <div class="shortcut-hint">快捷鍵：<span class="kbd">/</span> 搜尋 · <span class="kbd">Esc</span> 清除關鍵字</div>
     </div>
 
     <div id="directoryContainer"></div>
   </main>
 
   <footer class="footer-note">
-    資料來源：OneDrive「名片集」資料夾（共 127 張 .heic 照片已全數歸檔至 01～08 產業別／41 家公司子資料夾；00_待整理_新上傳名片 已清空）
+    資料來源：OneDrive「名片集」資料夾
   </footer>
+
+  <button type="button" class="back-to-top" id="btnBackToTop" aria-label="回到頂端">↑ 頂端</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
     const ONEDRIVE_ROOT_URL = "https://1drv.ms/f/c/86b2db5325c72033/IgDsQPyZfP8LTLK2v03P3panAYauiRH8n0HohbrpXtVUZto";
@@ -1838,60 +2248,199 @@
       }
     ];
 
+    // === Upgraded Logical Taxonomy (Decoupled from OneDrive Physical Folders) ===
+    const SEGMENTS = [
+      { id: "industry", title: "產業界・科技供應鏈", subtitle: "依上游設備材料 ▸ 中游晶圓封測 ▸ 下游系統整合排序" },
+      { id: "finance", title: "金融機構", subtitle: "Buy-Side（投信／壽險／投資公司）與 Sell-Side（證券／投行／銀行）" },
+      { id: "research", title: "學研與產業智庫", subtitle: "大學院校、法人研究機構與科技市場顧問" }
+    ];
+
+    const DISPLAY_CATEGORIES = [
+      // Industry: Upstream -> Midstream -> Downstream -> Others
+      { id: "equip",      segment: "industry", stage: "上游｜設備與材料", dot: "#2563eb", name: "半導體與電子製程／檢測設備" },
+      { id: "pcb_mat",    segment: "industry", stage: "上游｜設備與材料", dot: "#2563eb", name: "PCB、IC 載板與銅箔基板材料" },
+      { id: "ic_design",  segment: "industry", stage: "上游｜IC 設計與製造", dot: "#0284c7", name: "IC 設計與 EDA／IP" },
+      { id: "foundry",    segment: "industry", stage: "上游｜IC 設計與製造", dot: "#0284c7", name: "晶圓代工 (Foundry)" },
+      { id: "memory",     segment: "industry", stage: "上游｜IC 設計與製造", dot: "#0284c7", name: "記憶體製造與儲存模組" },
+      { id: "osat",       segment: "industry", stage: "中游｜封裝與測試", dot: "#0891b2", name: "半導體封裝測試 (OSAT)" },
+      { id: "test_if",    segment: "industry", stage: "中游｜封裝與測試", dot: "#0891b2", name: "半導體測試介面與探針卡" },
+      { id: "components", segment: "industry", stage: "中下游｜零組件與光電", dot: "#0d9488", name: "電子零組件、連接器、散熱與通路" },
+      { id: "optical",    segment: "industry", stage: "中下游｜零組件與光電", dot: "#0d9488", name: "網通與光通訊 CPO" },
+      { id: "display",    segment: "industry", stage: "中下游｜零組件與光電", dot: "#0d9488", name: "面板與光電顯示" },
+      { id: "ai_server",  segment: "industry", stage: "下游｜系統與雲端", dot: "#4f46e5", name: "AI 伺服器、ODM、機殼與雲端軟體" },
+      { id: "others",     segment: "industry", stage: "其他產業", dot: "#64748b", name: "生技光學、車用精密與航運" },
+      // Finance
+      { id: "buyside",    segment: "finance",  stage: "Buy-Side", dot: "#0f766e", name: "投信、壽險、投顧與投資公司" },
+      { id: "sellside",   segment: "finance",  stage: "Sell-Side", dot: "#14b8a6", name: "證券、投行、銀行、期貨與資融" },
+      // Research
+      { id: "research",   segment: "research", stage: "學研智庫", dot: "#7c3aed", name: "大學、法人研究機構與市場智庫" }
+    ];
+
+    const DISPLAY_CAT_MAP = {};
+    DISPLAY_CATEGORIES.forEach((c) => { DISPLAY_CAT_MAP[c.id] = c; });
+
+    const FOUNDRY_REGEX = /(台積電|世界先進|Rapidus|聯華電子|力積電|\bTSMC\b|\bUMC\b|\bVIS\b)/;
+    const IR_REGEX = /(投資人關係|投資關係|發言人|財務長|財務處|財務部|公司治理|企劃|investor\s*relations|\bir\b|\bcfo\b|spokesperson)/i;
+
+    function getDisplayCategoryId(item) {
+      const comp = (item.company || "") + " " + (item.companyFolder || "");
+      if (FOUNDRY_REGEX.test(comp)) {
+        return "foundry";
+      }
+      switch (item.industryId) {
+        case "01": return "ic_design";
+        case "02": return "osat";
+        case "03": return "test_if";
+        case "04": return "equip";
+        case "05": return "components";
+        case "06": return "buyside";
+        case "07": return "sellside";
+        case "08": return "research";
+        case "09": return "pcb_mat";
+        case "10": return "memory";
+        case "11": return "optical";
+        case "12": return "ai_server";
+        case "13": return "display";
+        case "14": return "others";
+        default: return "others";
+      }
+    }
+
+    function isIRContact(item) {
+      return IR_REGEX.test(item.title || "");
+    }
+
+    function extractTickerKey(companyName) {
+      const m = (companyName || "").match(/\b(\d{4})\b/);
+      return m ? "0_" + m[1] : "1_" + (companyName || "");
+    }
+
     // State
-    let selectedIndustry = "ALL";
+    let selectedSegment = "ALL"; // "ALL" | "industry" | "finance" | "research"
+    let selectedCategory = "ALL";
     let selectedTier = "ALL";
+    let sortMode = "contacts_desc"; // "contacts_desc" | "tier_asc" | "ticker_asc"
     let searchQuery = "";
     let viewMode = "hierarchy"; // "hierarchy" | "flat"
+    const quickFilters = { ir: false, exec: false, email: false, mobile: false };
+    const collapsedCats = new Set();
+    let allCollapsed = false;
 
     // DOM References
     const searchInput = document.getElementById("searchInput");
     const industrySelect = document.getElementById("industrySelect");
     const tierSelect = document.getElementById("tierSelect");
+    const sortSelect = document.getElementById("sortSelect");
     const industryPills = document.getElementById("industryPills");
     const directoryContainer = document.getElementById("directoryContainer");
     const resultSummary = document.getElementById("resultSummary");
     const btnReset = document.getElementById("btnReset");
     const btnHierarchyView = document.getElementById("btnHierarchyView");
     const btnFlatView = document.getElementById("btnFlatView");
+    const btnToggleCollapse = document.getElementById("btnToggleCollapse");
+    const btnExportCsv = document.getElementById("btnExportCsv");
+    const btnBackToTop = document.getElementById("btnBackToTop");
+    const toastEl = document.getElementById("toast");
+
+    let toastTimer = null;
+    function showToast(msg) {
+      if (!toastEl) return;
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2200);
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function getVisibleCategories() {
+      if (selectedSegment === "ALL") return DISPLAY_CATEGORIES;
+      return DISPLAY_CATEGORIES.filter((c) => c.segment === selectedSegment);
+    }
+
+    function updateSegmentCounts() {
+      const counts = { ALL: cardsData.length, industry: 0, finance: 0, research: 0 };
+      cardsData.forEach((item) => {
+        const cat = DISPLAY_CAT_MAP[getDisplayCategoryId(item)];
+        if (cat && counts[cat.segment] !== undefined) counts[cat.segment]++;
+      });
+      const setTxt = (id, val) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = `${val} 人`;
+      };
+      setTxt("segCountAll", counts.ALL);
+      setTxt("segCountIndustry", counts.industry);
+      setTxt("segCountFinance", counts.finance);
+      setTxt("segCountResearch", counts.research);
+
+      const elInd = document.getElementById("kpiIndustries");
+      if (elInd) elInd.textContent = String(DISPLAY_CATEGORIES.length);
+
+      const sub = document.querySelector(".hero-subtitle");
+      if (sub) {
+        const totalCompanies = new Set(cardsData.map((c) => c.industryFolder + "/" + c.companyFolder)).size;
+        const totalPhotos = cardsData.reduce((acc, c) => acc + (c.files ? c.files.length : 0), 0);
+        sub.innerHTML = `產業界 ${counts.industry} 人（依上中下游排序）· 金融機構 ${counts.finance} 人 · 學研智庫 ${counts.research} 人 · 共 ${totalCompanies} 家機構、${cardsData.length} 位聯絡人（${totalPhotos} 張照片）`;
+      }
+    }
 
     function initFilters() {
-      // Populate industrySelect cleanly using string values only
-      industrySelect.innerHTML = '<option value="ALL">所有產業類別 (8 大類)</option>';
-      INDUSTRIES.forEach((ind) => {
-        const count = cardsData.filter((c) => c.industryId === ind.id).length;
+      updateSegmentCounts();
+      const visibleCats = getVisibleCategories();
+
+      industrySelect.innerHTML = `<option value="ALL">所有子分類 (${visibleCats.length} 類)</option>`;
+      visibleCats.forEach((cat) => {
+        const count = cardsData.filter((c) => getDisplayCategoryId(c) === cat.id).length;
+        if (count === 0) return;
         const opt = document.createElement("option");
-        opt.value = ind.id;
-        opt.textContent = `${ind.name} (${count} 人)`;
+        opt.value = cat.id;
+        opt.textContent = `[${cat.stage}] ${cat.name} (${count} 人)`;
         industrySelect.appendChild(opt);
       });
 
+      if (selectedCategory !== "ALL" && !visibleCats.some((c) => c.id === selectedCategory)) {
+        selectedCategory = "ALL";
+      }
+      industrySelect.value = selectedCategory;
       renderPills();
     }
 
     function renderPills() {
       industryPills.innerHTML = "";
+      const visibleCats = getVisibleCategories();
+      const segTotal = cardsData.filter((item) => {
+        if (selectedSegment === "ALL") return true;
+        return DISPLAY_CAT_MAP[getDisplayCategoryId(item)].segment === selectedSegment;
+      }).length;
+
       const allBtn = document.createElement("button");
       allBtn.type = "button";
-      allBtn.className = `ind-pill ${selectedIndustry === "ALL" ? "active" : ""}`;
-      allBtn.innerHTML = `全部產業 <span class="ind-count">${cardsData.length}</span>`;
+      allBtn.className = `ind-pill ${selectedCategory === "ALL" ? "active" : ""}`;
+      allBtn.innerHTML = `全部子分類 <span class="ind-count">${segTotal}</span>`;
       allBtn.addEventListener("click", () => {
-        selectedIndustry = "ALL";
+        selectedCategory = "ALL";
         industrySelect.value = "ALL";
         renderPills();
         renderDirectory();
       });
       industryPills.appendChild(allBtn);
 
-      INDUSTRIES.forEach((ind) => {
-        const count = cardsData.filter((c) => c.industryId === ind.id).length;
+      visibleCats.forEach((cat) => {
+        const count = cardsData.filter((c) => getDisplayCategoryId(c) === cat.id).length;
+        if (count === 0) return;
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.className = `ind-pill ${selectedIndustry === ind.id ? "active" : ""}`;
-        btn.innerHTML = `${ind.name} <span class="ind-count">${count}</span>`;
+        btn.className = `ind-pill seg-${cat.segment} ${selectedCategory === cat.id ? "active" : ""}`;
+        btn.innerHTML = `<span class="stage-dot" style="background:${selectedCategory === cat.id ? '#fff' : cat.dot}"></span>${cat.name} <span class="ind-count">${count}</span>`;
         btn.addEventListener("click", () => {
-          selectedIndustry = ind.id;
-          industrySelect.value = ind.id;
+          selectedCategory = cat.id;
+          industrySelect.value = cat.id;
           renderPills();
           renderDirectory();
         });
@@ -1902,14 +2451,22 @@
     function getFilteredData() {
       const q = searchQuery.trim().toLowerCase();
       return cardsData.filter((item) => {
-        if (selectedIndustry !== "ALL" && item.industryId !== selectedIndustry) {
-          return false;
-        }
-        if (selectedTier !== "ALL" && String(item.tier) !== String(selectedTier)) {
-          return false;
-        }
+        const catId = getDisplayCategoryId(item);
+        const cat = DISPLAY_CAT_MAP[catId];
+
+        if (selectedSegment !== "ALL" && cat.segment !== selectedSegment) return false;
+        if (selectedCategory !== "ALL" && catId !== selectedCategory) return false;
+        if (selectedTier !== "ALL" && String(item.tier) !== String(selectedTier)) return false;
+
+        if (quickFilters.ir && !isIRContact(item)) return false;
+        if (quickFilters.exec && Number(item.tier) > 2) return false;
+        if (quickFilters.email && !(item.email && item.email.trim())) return false;
+        if (quickFilters.mobile && !(item.mobile && item.mobile.trim())) return false;
+
         if (q) {
           const haystack = [
+            cat.name,
+            cat.stage,
             item.industry,
             item.industryFolder,
             item.company,
@@ -1931,28 +2488,147 @@
       });
     }
 
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (e) {
+        showToast("複製失敗，請手動選取");
+      }
+      document.body.removeChild(ta);
+    }
+
+    function downloadVCard(idx) {
+      const item = cardsData[idx];
+      if (!item) return;
+      const lines = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        `FN:${item.name}${item.enName ? " (" + item.enName + ")" : ""}`,
+        `N:${item.name};;;;`,
+        `ORG:${item.company}`,
+        `TITLE:${item.title || ""}`
+      ];
+      if (item.phone) lines.push(`TEL;TYPE=WORK,VOICE:${item.phone}`);
+      if (item.mobile) lines.push(`TEL;TYPE=CELL:${item.mobile}`);
+      if (item.fax) lines.push(`TEL;TYPE=WORK,FAX:${item.fax}`);
+      if (item.email) lines.push(`EMAIL;TYPE=WORK:${item.email}`);
+      if (item.address) lines.push(`ADR;TYPE=WORK:;;${item.address};;;;`);
+      lines.push(`NOTE:OneDrive: ${item.industryFolder}/${item.companyFolder}`);
+      lines.push("END:VCARD");
+
+      const blob = new Blob([lines.join("\r\n")], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `${item.name}_${item.companyFolder}.vcf`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(`已下載 ${item.name} 的名片檔 (.vcf)`);
+    }
+
+    function copyContactSummary(idx) {
+      const item = cardsData[idx];
+      if (!item) return;
+      const parts = [
+        `${item.name}${item.enName ? " (" + item.enName + ")" : ""}`,
+        `${item.company}｜${item.title || ""}`
+      ];
+      if (item.phone) parts.push(`電話：${item.phone}`);
+      if (item.mobile) parts.push(`手機：${item.mobile}`);
+      if (item.email) parts.push(`Email：${item.email}`);
+      if (item.address) parts.push(`地址：${item.address}`);
+      copyText(parts.join("\n"), `已複製 ${item.name} 的聯絡資訊`);
+    }
+
+    function exportFilteredCsv() {
+      const filtered = getFilteredData();
+      if (filtered.length === 0) {
+        showToast("目前沒有可匯出的篩選結果");
+        return;
+      }
+      const headers = ["大族群", "供應鏈階段", "子分類", "公司/機構", "姓名", "英文名", "職階", "職稱", "電話", "手機", "Email", "地址", "OneDrive資料夾", "照片檔名"];
+      const segNames = { industry: "產業界", finance: "金融機構", research: "學研智庫" };
+      const csvEscape = (v) => `"${String(v || "").replace(/"/g, '""')}"`;
+
+      const rows = [headers.map(csvEscape).join(",")];
+      filtered.forEach((item) => {
+        const cat = DISPLAY_CAT_MAP[getDisplayCategoryId(item)];
+        rows.push([
+          segNames[cat.segment] || cat.segment,
+          cat.stage,
+          cat.name,
+          item.company,
+          item.name,
+          item.enName,
+          `Tier ${item.tier}`,
+          item.title,
+          item.phone,
+          item.mobile,
+          item.email,
+          item.address,
+          `${item.industryFolder}/${item.companyFolder}`,
+          (item.files || []).join("; ")
+        ].map(csvEscape).join(","));
+      });
+
+      const blob = new Blob(["\uFEFF" + rows.join("\r\n")], { type: "text/csv;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      const today = new Date().toISOString().slice(0, 10);
+      a.download = `名片目錄匯出_${today}_${filtered.length}筆.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(`已匯出 ${filtered.length} 筆聯絡人至 CSV`);
+    }
+
     function createCardHTML(item, showCompanyContext) {
+      const idx = cardsData.indexOf(item);
+      const cat = DISPLAY_CAT_MAP[getDisplayCategoryId(item)];
       const tierBadgeClass = `tier-${item.tier}`;
       const tierText = TIER_LABELS[item.tier] || `Tier ${item.tier}`;
       const folderUrl = getFolderUrl(`${item.industryFolder}/${item.companyFolder}`);
-      const filesListHTML = item.files
+      const irBadge = isIRContact(item) ? `<span class="ir-tag">IR/財務</span>` : "";
+
+      const filesListHTML = (item.files || [])
         .map(
-          (f, idx) => `
+          (f, fIdx) => `
           <div class="file-row">
-            <span>${idx === 0 ? "正面檔名" : idx === 1 ? "反面檔名" : "附加檔名"}</span>
-            <a class="file-tag" style="text-decoration:none;color:#1e40af;" href="${folderUrl}" target="_blank" rel="noopener noreferrer">${f} ↗</a>
+            <span>${fIdx === 0 ? "正面檔名" : fIdx === 1 ? "反面檔名" : "附加檔名"}</span>
+            <a class="file-tag" href="${folderUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(f)} ↗</a>
           </div>`
         )
         .join("");
 
       const infoRows = [];
-      if (item.phone) infoRows.push(`<div><strong>電話：</strong>${item.phone}</div>`);
-      if (item.mobile) infoRows.push(`<div><strong>手機：</strong>${item.mobile}</div>`);
-      if (item.fax) infoRows.push(`<div><strong>傳真：</strong>${item.fax}</div>`);
-      if (item.email) infoRows.push(`<div><strong>Email：</strong><a href="mailto:${item.email}" style="color:#1d4ed8;text-decoration:none;">${item.email}</a></div>`);
-      if (item.address) infoRows.push(`<div><strong>地址：</strong>${item.address}</div>`);
-      const infoBlock = infoRows.length
-        ? `<div style="margin-top:10px;font-size:13px;color:#334155;display:flex;flex-direction:column;gap:3px;">${infoRows.join("")}</div>`
+      if (item.phone) infoRows.push(`<div><strong>電話：</strong><a href="tel:${escapeHtml(item.phone)}">${escapeHtml(item.phone)}</a></div>`);
+      if (item.mobile) infoRows.push(`<div><strong>手機：</strong><a href="tel:${escapeHtml(item.mobile)}">${escapeHtml(item.mobile)}</a></div>`);
+      if (item.fax) infoRows.push(`<div><strong>傳真：</strong>${escapeHtml(item.fax)}</div>`);
+      if (item.email) infoRows.push(`<div><strong>Email：</strong><a href="mailto:${escapeHtml(item.email)}">${escapeHtml(item.email)}</a></div>`);
+      if (item.address) infoRows.push(`<div><strong>地址：</strong>${escapeHtml(item.address)}</div>`);
+      const infoBlock = infoRows.length ? `<div class="info-block">${infoRows.join("")}</div>` : "";
+
+      const emailCopyBtn = item.email
+        ? `<button type="button" class="btn-mini" data-action="copy-email" data-email="${escapeHtml(item.email)}">複製 Email</button>`
         : "";
 
       return `
@@ -1960,36 +2636,127 @@
           <div>
             ${
               showCompanyContext
-                ? `<div class="flat-context">${item.industry} ▸ ${item.company}</div>`
+                ? `<div class="flat-context">[${escapeHtml(cat.stage)}] ${escapeHtml(cat.name)} ▸ ${escapeHtml(item.company)}</div>`
                 : ""
             }
             <div class="card-top">
               <div>
-                <span class="person-name">${item.name}</span>
-                <span class="person-en">${item.enName}</span>
-                <div class="person-role">${item.title}</div>
+                <span class="person-name">${escapeHtml(item.name)}</span>
+                <span class="person-en">${escapeHtml(item.enName)}</span>${irBadge}
+                <div class="person-role">${escapeHtml(item.title)}</div>
               </div>
               <span class="tier-badge ${tierBadgeClass}">${tierText}</span>
             </div>
             ${infoBlock}
           </div>
-          <div class="card-files">
-            <div class="file-row">
-              <span>OneDrive 歸檔資料夾</span>
-              <a class="company-link" href="${folderUrl}" target="_blank" rel="noopener noreferrer">
-                ${item.industryFolder}/${item.companyFolder} ↗
-              </a>
+          <div>
+            <div class="card-actions">
+              <button type="button" class="btn-mini" data-action="copy-all" data-idx="${idx}">複製聯絡資訊</button>
+              ${emailCopyBtn}
+              <button type="button" class="btn-mini" data-action="vcard" data-idx="${idx}">匯出通訊錄 (.vcf)</button>
             </div>
-            ${filesListHTML}
+            <div class="card-files">
+              <div class="file-row">
+                <span>OneDrive 歸檔</span>
+                <a class="company-link" href="${folderUrl}" target="_blank" rel="noopener noreferrer">
+                  ${escapeHtml(item.companyFolder)} ↗
+                </a>
+              </div>
+              ${filesListHTML}
+            </div>
           </div>
         </article>
       `;
     }
 
+    function sortCompanyGroups(groups) {
+      return [...groups].sort((a, b) => {
+        if (sortMode === "contacts_desc") {
+          if (b.contacts.length !== a.contacts.length) return b.contacts.length - a.contacts.length;
+          return extractTickerKey(a.company).localeCompare(extractTickerKey(b.company), "zh-Hant");
+        }
+        if (sortMode === "tier_asc") {
+          const minA = Math.min(...a.contacts.map((c) => Number(c.tier) || 5));
+          const minB = Math.min(...b.contacts.map((c) => Number(c.tier) || 5));
+          if (minA !== minB) return minA - minB;
+          if (b.contacts.length !== a.contacts.length) return b.contacts.length - a.contacts.length;
+          return a.company.localeCompare(b.company, "zh-Hant");
+        }
+        // ticker_asc
+        return extractTickerKey(a.company).localeCompare(extractTickerKey(b.company), "zh-Hant");
+      });
+    }
+
+    function renderCategorySection(cat, catItems) {
+      const companyMap = new Map();
+      catItems.forEach((item) => {
+        const key = item.industryFolder + "/" + item.companyFolder;
+        if (!companyMap.has(key)) {
+          companyMap.set(key, {
+            company: item.company,
+            industryFolder: item.industryFolder,
+            companyFolder: item.companyFolder,
+            contacts: []
+          });
+        }
+        companyMap.get(key).contacts.push(item);
+      });
+
+      const sortedCompanies = sortCompanyGroups(Array.from(companyMap.values()));
+
+      const companiesHTML = sortedCompanies
+        .map((group) => {
+          const sortedContacts = [...group.contacts].sort((a, b) => a.tier - b.tier);
+          const photoCount = sortedContacts.reduce((s, c) => s + (c.files ? c.files.length : 0), 0);
+
+          return `
+            <div class="company-block">
+              <div class="company-header">
+                <div class="company-title-area">
+                  <span class="company-name">${escapeHtml(group.company)}</span>
+                  <span class="company-folder-badge">${escapeHtml(group.companyFolder)}</span>
+                  <span style="font-size:12px;color:#64748b;font-weight:600;">
+                    ${sortedContacts.length} 位聯絡人 · ${photoCount} 張照片
+                  </span>
+                </div>
+                <a class="company-link" href="${getFolderUrl(group.industryFolder + '/' + group.companyFolder)}" target="_blank" rel="noopener noreferrer">
+                  OneDrive 子資料夾 ↗
+                </a>
+              </div>
+              <div class="cards-grid">
+                ${sortedContacts.map((c) => createCardHTML(c, false)).join("")}
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      const indPhotoCount = catItems.reduce((s, c) => s + (c.files ? c.files.length : 0), 0);
+      const isCollapsed = collapsedCats.has(cat.id);
+
+      return `
+        <section class="industry-section ${isCollapsed ? "collapsed" : ""}" data-cat-id="${cat.id}">
+          <div class="industry-header seg-${cat.segment}" data-toggle-cat="${cat.id}">
+            <div class="industry-title-wrap">
+              <span class="collapse-arrow">▼</span>
+              <span class="stage-badge">${escapeHtml(cat.stage)}</span>
+              <h2 class="industry-title">${escapeHtml(cat.name)}</h2>
+            </div>
+            <div class="industry-meta">
+              ${sortedCompanies.length} 家機構 · ${catItems.length} 位聯絡人 · ${indPhotoCount} 張照片
+            </div>
+          </div>
+          <div class="company-list">
+            ${companiesHTML}
+          </div>
+        </section>
+      `;
+    }
+
     function renderDirectory() {
       const filtered = getFilteredData();
-      const uniqueCompanies = new Set(filtered.map((c) => c.company)).size;
-      const totalFiles = filtered.reduce((acc, c) => acc + c.files.length, 0);
+      const uniqueCompanies = new Set(filtered.map((c) => c.industryFolder + "/" + c.companyFolder)).size;
+      const totalFiles = filtered.reduce((acc, c) => acc + (c.files ? c.files.length : 0), 0);
 
       resultSummary.textContent = `目前顯示 ${filtered.length} 位聯絡人（涵蓋 ${uniqueCompanies} 家機構 · 共 ${totalFiles} 張名片照片）`;
 
@@ -1997,17 +2764,21 @@
         directoryContainer.innerHTML = `
           <div class="empty-state">
             <h3>找不到符合篩選條件的名片聯絡人</h3>
-            <p style="margin-top:8px;">請嘗試放寬關鍵字，或點擊「重設所有篩選條件」檢視完整 66 位聯絡人名冊。</p>
+            <p style="margin-top:8px;">請嘗試放寬關鍵字，或點擊「重設篩選」檢視完整名冊。</p>
           </div>
         `;
         return;
       }
 
       if (viewMode === "flat") {
+        const catOrder = {};
+        DISPLAY_CATEGORIES.forEach((c, i) => { catOrder[c.id] = i; });
         const sortedFlat = [...filtered].sort((a, b) => {
           if (a.tier !== b.tier) return a.tier - b.tier;
-          if (a.industryId !== b.industryId) return a.industryId.localeCompare(b.industryId);
-          return a.company.localeCompare(b.company);
+          const oa = catOrder[getDisplayCategoryId(a)] ?? 99;
+          const ob = catOrder[getDisplayCategoryId(b)] ?? 99;
+          if (oa !== ob) return oa - ob;
+          return a.company.localeCompare(b.company, "zh-Hant");
         });
         directoryContainer.innerHTML = `<div class="flat-grid">${sortedFlat
           .map((item) => createCardHTML(item, true))
@@ -2015,85 +2786,110 @@
         return;
       }
 
-      // Hierarchical View: Industry -> Company -> Tier sorted
-      const sectionsHTML = INDUSTRIES.map((ind) => {
-        const indItems = filtered.filter((c) => c.industryId === ind.id);
-        if (indItems.length === 0) return "";
+      // Hierarchical View: Grouped by Segment (Industry / Finance / Research) -> Supply-Chain Categories -> Sorted Companies -> Tier
+      const segmentsToRender = selectedSegment === "ALL"
+        ? SEGMENTS
+        : SEGMENTS.filter((s) => s.id === selectedSegment);
 
-        // Group by company preserving appearance order
-        const companyOrder = [];
-        const companyMap = new Map();
-        indItems.forEach((item) => {
-          if (!companyMap.has(item.company)) {
-            companyMap.set(item.company, {
-              company: item.company,
-              companyFolder: item.companyFolder,
-              contacts: []
-            });
-            companyOrder.push(item.company);
-          }
-          companyMap.get(item.company).contacts.push(item);
+      const htmlParts = [];
+      segmentsToRender.forEach((seg) => {
+        const segCats = DISPLAY_CATEGORIES.filter((c) => c.segment === seg.id);
+        const segSections = [];
+        let segContacts = 0;
+        const segCompSet = new Set();
+
+        segCats.forEach((cat) => {
+          const catItems = filtered.filter((item) => getDisplayCategoryId(item) === cat.id);
+          if (catItems.length === 0) return;
+          segContacts += catItems.length;
+          catItems.forEach((it) => segCompSet.add(it.industryFolder + "/" + it.companyFolder));
+          segSections.push(renderCategorySection(cat, catItems));
         });
 
-        const companiesHTML = companyOrder
-          .map((compName) => {
-            const group = companyMap.get(compName);
-            const sortedContacts = [...group.contacts].sort((a, b) => a.tier - b.tier);
-            const photoCount = sortedContacts.reduce((s, c) => s + c.files.length, 0);
+        if (segSections.length === 0) return;
 
-            return `
-              <div class="company-block">
-                <div class="company-header">
-                  <div class="company-title-area">
-                    <span class="company-name">${group.company}</span>
-                    <span class="company-folder-badge">📁 ${ind.folder}/${group.companyFolder}</span>
-                    <span style="font-size:12px;color:#64748b;font-weight:600;">
-                      ${sortedContacts.length} 位聯絡人 · ${photoCount} 張照片
-                    </span>
-                  </div>
-                  <a class="company-link" href="${getFolderUrl(ind.folder + '/' + group.companyFolder)}" target="_blank" rel="noopener noreferrer">
-                    前往 OneDrive 子資料夾 ↗
-                  </a>
-                </div>
-                <div class="cards-grid">
-                  ${sortedContacts.map((c) => createCardHTML(c, false)).join("")}
-                </div>
+        if (selectedSegment === "ALL") {
+          htmlParts.push(`
+            <div class="segment-banner seg-${seg.id}">
+              <div class="segment-banner-title">
+                <span>${escapeHtml(seg.title)}</span>
+                <span style="font-size:12.5px;font-weight:600;opacity:0.78;">— ${escapeHtml(seg.subtitle)}</span>
               </div>
-            `;
-          })
-          .join("");
-
-        const indPhotoCount = indItems.reduce((s, c) => s + c.files.length, 0);
-
-        return `
-          <section class="industry-section">
-            <div class="industry-header">
-              <div class="industry-title-wrap">
-                <span class="industry-folder-tag">📂 ${ind.folder}</span>
-                <h2 class="industry-title">${ind.name}</h2>
-              </div>
-              <div class="industry-meta">
-                ${companyOrder.length} 家機構 · ${indItems.length} 位聯絡人 · ${indPhotoCount} 張照片
-              </div>
+              <div class="segment-banner-meta">${segCompSet.size} 家機構 · ${segContacts} 位聯絡人</div>
             </div>
-            <div class="company-list">
-              ${companiesHTML}
-            </div>
-          </section>
-        `;
-      }).join("");
+          `);
+        }
+        htmlParts.push(segSections.join(""));
+      });
 
-      directoryContainer.innerHTML = sectionsHTML;
+      directoryContainer.innerHTML = htmlParts.join("");
     }
 
     // Event Listeners
+    const segmentTabsEl = document.getElementById("segmentTabs");
+    if (segmentTabsEl) {
+      segmentTabsEl.addEventListener("click", (e) => {
+        const btn = e.target.closest ? e.target.closest(".seg-tab") : null;
+        if (!btn) return;
+        selectedSegment = btn.getAttribute("data-seg") || "ALL";
+        selectedCategory = "ALL";
+        document.querySelectorAll(".seg-tab").forEach((t) => {
+          t.classList.toggle("active", t.getAttribute("data-seg") === selectedSegment);
+        });
+        initFilters();
+        renderDirectory();
+      });
+    }
+
+    const quickChipsEl = document.getElementById("quickChips");
+    if (quickChipsEl) {
+      quickChipsEl.addEventListener("click", (e) => {
+        const btn = e.target.closest ? e.target.closest(".q-chip") : null;
+        if (!btn) return;
+        const key = btn.getAttribute("data-filter");
+        if (key && key in quickFilters) {
+          quickFilters[key] = !quickFilters[key];
+          btn.classList.toggle("active", quickFilters[key]);
+          renderDirectory();
+        }
+      });
+    }
+
+    if (directoryContainer) {
+      directoryContainer.addEventListener("click", (e) => {
+        const header = e.target.closest ? e.target.closest("[data-toggle-cat]") : null;
+        if (header) {
+          const catId = header.getAttribute("data-toggle-cat");
+          const sec = header.closest(".industry-section");
+          if (collapsedCats.has(catId)) {
+            collapsedCats.delete(catId);
+            if (sec) sec.classList.remove("collapsed");
+          } else {
+            collapsedCats.add(catId);
+            if (sec) sec.classList.add("collapsed");
+          }
+          return;
+        }
+        const actionBtn = e.target.closest ? e.target.closest("[data-action]") : null;
+        if (!actionBtn) return;
+        const action = actionBtn.getAttribute("data-action");
+        if (action === "copy-all") {
+          copyContactSummary(Number(actionBtn.getAttribute("data-idx")));
+        } else if (action === "copy-email") {
+          copyText(actionBtn.getAttribute("data-email"), "已複製 Email 至剪貼簿");
+        } else if (action === "vcard") {
+          downloadVCard(Number(actionBtn.getAttribute("data-idx")));
+        }
+      });
+    }
+
     searchInput.addEventListener("input", (e) => {
       searchQuery = e.target.value;
       renderDirectory();
     });
 
     industrySelect.addEventListener("change", (e) => {
-      selectedIndustry = e.target.value;
+      selectedCategory = e.target.value;
       renderPills();
       renderDirectory();
     });
@@ -2103,14 +2899,50 @@
       renderDirectory();
     });
 
+    if (sortSelect) {
+      sortSelect.addEventListener("change", (e) => {
+        sortMode = e.target.value;
+        renderDirectory();
+      });
+    }
+
+    if (btnToggleCollapse) {
+      btnToggleCollapse.addEventListener("click", () => {
+        allCollapsed = !allCollapsed;
+        collapsedCats.clear();
+        if (allCollapsed) {
+          DISPLAY_CATEGORIES.forEach((c) => collapsedCats.add(c.id));
+          btnToggleCollapse.textContent = "展開全部產業";
+        } else {
+          btnToggleCollapse.textContent = "收合全部產業";
+        }
+        renderDirectory();
+      });
+    }
+
+    if (btnExportCsv) {
+      btnExportCsv.addEventListener("click", exportFilteredCsv);
+    }
+
     btnReset.addEventListener("click", () => {
-      selectedIndustry = "ALL";
+      selectedSegment = "ALL";
+      selectedCategory = "ALL";
       selectedTier = "ALL";
+      sortMode = "contacts_desc";
       searchQuery = "";
       searchInput.value = "";
       industrySelect.value = "ALL";
       tierSelect.value = "ALL";
-      renderPills();
+      if (sortSelect) sortSelect.value = "contacts_desc";
+      Object.keys(quickFilters).forEach((k) => { quickFilters[k] = false; });
+      document.querySelectorAll(".q-chip").forEach((c) => c.classList.remove("active"));
+      document.querySelectorAll(".seg-tab").forEach((t) => {
+        t.classList.toggle("active", t.getAttribute("data-seg") === "ALL");
+      });
+      allCollapsed = false;
+      collapsedCats.clear();
+      if (btnToggleCollapse) btnToggleCollapse.textContent = "收合全部產業";
+      initFilters();
       renderDirectory();
     });
 
@@ -2127,6 +2959,28 @@
       btnHierarchyView.classList.remove("active");
       renderDirectory();
     });
+
+    // Keyboard shortcuts: '/' focuses search, 'Escape' clears search
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && document.activeElement !== searchInput) {
+        e.preventDefault();
+        searchInput.focus();
+      } else if (e.key === "Escape" && searchQuery) {
+        searchQuery = "";
+        searchInput.value = "";
+        renderDirectory();
+      }
+    });
+
+    // Back to top button
+    if (btnBackToTop) {
+      window.addEventListener("scroll", () => {
+        btnBackToTop.classList.toggle("show", window.scrollY > 400);
+      });
+      btnBackToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
 
     // Initialize
     initFilters();
