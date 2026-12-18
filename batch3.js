@@ -1776,6 +1776,1563 @@
     }
   });
 
+
+  // === Batch 9 (20261217_*): 148 photos -> 78 new contacts + 3 updated existing contacts ===
+  const batch9Contacts = [
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "艾德恩資產管理 EDN Capital",
+    "companyFolder": "艾德恩資產管理_EDNCapital",
+    "name": "尹俊翰",
+    "enName": "Alvin Yin",
+    "tier": 5,
+    "title": "產業研究員 (Analyst)",
+    "phone": "+886-2-2737-5288",
+    "mobile": "+886-900-643-883",
+    "fax": "",
+    "email": "Jyunhanyin@gmail.com",
+    "address": "106 台北市大安區敦化南路二段267號17樓",
+    "files": [
+      "20261217_065830763_iOS.heic",
+      "20261217_065835038_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "08",
+    "industry": "八、科技產業研究與市場智庫 (Tech Research)",
+    "industryFolder": "08_科技產業研究與市場智庫",
+    "company": "DIGITIMES 大椽股份有限公司",
+    "companyFolder": "DIGITIMES_大椽",
+    "name": "林依美",
+    "enName": "Amy Lin",
+    "tier": 3,
+    "title": "專案經理 (Project Manager)",
+    "phone": "(02)8712-8866 ext.828",
+    "mobile": "0939-290-317",
+    "fax": "(02)8712-3366",
+    "email": "amy.lin@digitimes.com",
+    "address": "105 台北市松山區民生東路四段133號12樓",
+    "files": [
+      "20261217_065934943_iOS.heic",
+      "20261217_065940514_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "台灣摩根士丹利證券 Morgan Stanley",
+    "companyFolder": "摩根士丹利_MorganStanley",
+    "name": "劉勁甫",
+    "enName": "Dylan Liu",
+    "tier": 4,
+    "title": "研究／法人團隊",
+    "phone": "(8862)2730-1723 / 2730-2888",
+    "mobile": "",
+    "fax": "",
+    "email": "dylan.liu@morganstanley.com",
+    "address": "110 台北市信義路五段7號 台北101大樓83樓",
+    "files": [
+      "20261217_065948187_iOS.heic",
+      "20261217_065951572_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "台灣摩根士丹利證券 Morgan Stanley",
+    "companyFolder": "摩根士丹利_MorganStanley",
+    "name": "安識綸",
+    "enName": "Othman Alaoui",
+    "tier": 4,
+    "title": "研究／法人團隊",
+    "phone": "(8862)2730-2980 / 2730-2888",
+    "mobile": "",
+    "fax": "(8862)2730-1743",
+    "email": "othman.alaoui@morganstanley.com",
+    "address": "110 台北市信義路五段7號 台北101大樓83樓",
+    "files": [
+      "20261217_065957865_iOS.heic",
+      "20261217_070002090_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "台灣摩根士丹利證券 Morgan Stanley",
+    "companyFolder": "摩根士丹利_MorganStanley",
+    "name": "顏若涵",
+    "enName": "Irene Yen",
+    "tier": 4,
+    "title": "研究／法人團隊",
+    "phone": "(8862)2730-2869 / 2730-2888",
+    "mobile": "",
+    "fax": "",
+    "email": "irene.yen@morganstanley.com",
+    "address": "110 台北市信義路五段7號 台北101大樓83樓",
+    "files": [
+      "20261217_070008962_iOS.heic",
+      "20261217_070013292_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "台灣摩根士丹利證券 Morgan Stanley",
+    "companyFolder": "摩根士丹利_MorganStanley",
+    "name": "陳奕辰",
+    "enName": "Samantha Chen",
+    "tier": 4,
+    "title": "研究／法人團隊",
+    "phone": "(8862)2730-2876 / 2730-2888",
+    "mobile": "",
+    "fax": "",
+    "email": "samantha.chen@morganstanley.com",
+    "address": "110 台北市信義路五段7號 台北101大樓83樓",
+    "files": [
+      "20261217_070021130_iOS.heic",
+      "20261217_070025852_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "台灣摩根士丹利證券 Morgan Stanley",
+    "companyFolder": "摩根士丹利_MorganStanley",
+    "name": "吳昱叡, CFA",
+    "enName": "Ray Wu, CFA",
+    "tier": 2,
+    "title": "副總裁 (Vice President)",
+    "phone": "(8862)2730-2871 / 2730-2888",
+    "mobile": "",
+    "fax": "",
+    "email": "ray.wu@morganstanley.com",
+    "address": "110 台北市信義路五段7號 台北101大樓83樓",
+    "files": [
+      "20261217_070032576_iOS.heic",
+      "20261217_070037037_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "台灣摩根士丹利證券 Morgan Stanley",
+    "companyFolder": "摩根士丹利_MorganStanley",
+    "name": "顏志天, CFA",
+    "enName": "Daniel Yen, CFA",
+    "tier": 2,
+    "title": "執行董事 (Executive Director)",
+    "phone": "(8862)2730-2863 / 2730-2888",
+    "mobile": "",
+    "fax": "",
+    "email": "daniel.yen@morganstanley.com",
+    "address": "110 台北市信義路五段7號 台北101大樓83樓",
+    "files": [
+      "20261217_070049498_iOS.heic",
+      "20261217_070055203_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "施羅德投信 Schroders",
+    "companyFolder": "施羅德投信_Schroders",
+    "name": "皮海婷",
+    "enName": "Helena Pi",
+    "tier": 2,
+    "title": "基金管理部 副總裁 / 基金經理 (VP, Fund Manager)",
+    "phone": "+886-2-8723-6716 / 2722-1868",
+    "mobile": "",
+    "fax": "+886-2-2722-3899",
+    "email": "helena.pi@schroders.com",
+    "address": "11047 台北市信義區信義路5段108號9樓",
+    "files": [
+      "20261217_070120744_iOS.heic",
+      "20261217_070125465_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "國泰綜合證券 Cathay Securities",
+    "companyFolder": "國泰證券_CathaySec",
+    "name": "陳文祥",
+    "enName": "Eric Chen",
+    "tier": 2,
+    "title": "資本市場處 承銷事業部 資深業務協理 (Senior Sales VP)",
+    "phone": "02-2326-9761",
+    "mobile": "0920-508-480",
+    "fax": "02-7711-9802",
+    "email": "wen.chen@cathaysec.com.tw",
+    "address": "10669 台北市敦化南路二段333號20樓",
+    "files": [
+      "20261217_070216906_iOS.heic",
+      "20261217_070222246_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "國泰綜合證券 Cathay Securities",
+    "companyFolder": "國泰證券_CathaySec",
+    "name": "李思翰",
+    "enName": "Daniel Lee",
+    "tier": 4,
+    "title": "資本市場處 承銷事業部 業務副理 (Sales Deputy Manager)",
+    "phone": "02-7711-1140",
+    "mobile": "0938-298-388",
+    "fax": "02-7711-9802",
+    "email": "daniel.lee@cathaysec.com.tw",
+    "address": "10669 台北市敦化南路二段333號20樓",
+    "files": [
+      "20261217_070228927_iOS.heic",
+      "20261217_070233785_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "UG Investment Advisers",
+    "companyFolder": "UG_Investment",
+    "name": "Dennis Chan",
+    "enName": "Dennis Chan",
+    "tier": 4,
+    "title": "Senior Analyst, Research Group",
+    "phone": "",
+    "mobile": "+886-9-5510-3684",
+    "fax": "+886-2-6602-1276 / +65-6491-5989",
+    "email": "DENNIS.CHAN@UGFUNDS.COM",
+    "address": "81A Clemenceau Avenue #05-18, UE Square, Singapore 239918",
+    "files": [
+      "20261217_070246344_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "路博邁投信 Neuberger Berman",
+    "companyFolder": "路博邁投信_NeubergerBerman",
+    "name": "許為傑, CFA, CAIA",
+    "enName": "Tommy Hsu, CFA, CAIA",
+    "tier": 2,
+    "title": "台灣機構法人業務 副總裁 (Institutional Client Advisor, VP)",
+    "phone": "02-8726-8269",
+    "mobile": "0958-379-957",
+    "fax": "02-6601-9330",
+    "email": "tommy.hsu@nb.com",
+    "address": "11065 台北市信義區忠孝東路五段68號 國泰置地廣場20樓",
+    "files": [
+      "20261217_070411458_iOS.heic",
+      "20261217_070420450_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "路博邁投信 Neuberger Berman",
+    "companyFolder": "路博邁投信_NeubergerBerman",
+    "name": "黃煜",
+    "enName": "Yusuf Huang",
+    "tier": 3,
+    "title": "基金經理 (Portfolio Manager)",
+    "phone": "02-8726-8231",
+    "mobile": "",
+    "fax": "02-6602-6454",
+    "email": "yusuf.huang@nb.com",
+    "address": "11065 台北市信義區忠孝東路五段68號 國泰置地廣場20樓",
+    "files": [
+      "20261217_070427325_iOS.heic",
+      "20261217_070431704_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "中國信託投信 CTBC Investments",
+    "companyFolder": "中國信託投信_CTBC",
+    "name": "謝齊晏",
+    "enName": "Chris Hsieh",
+    "tier": 3,
+    "title": "股權投資二科 經理 (Manager, Equity Investment Section II)",
+    "phone": "(02)2652-6688 ext.3719",
+    "mobile": "",
+    "fax": "(02)2789-1676",
+    "email": "chris.hsieh@ctbcinvestments.com",
+    "address": "11568 臺北市南港區經貿二路188號12樓",
+    "files": [
+      "20261217_070439475_iOS.heic",
+      "20261217_070444421_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "台灣人壽 Taiwan Life",
+    "companyFolder": "台灣人壽_TaiwanLife",
+    "name": "黃智宏",
+    "enName": "Jason Huang",
+    "tier": 5,
+    "title": "股權投資部 (Equity Investment Department)",
+    "phone": "(02)8170-9888 ext.6189",
+    "mobile": "0989-899-405",
+    "fax": "(02)2788-8735",
+    "email": "ChihHung.Huang@taiwanlife.com",
+    "address": "11568 臺北市南港區經貿二路188-1號9樓",
+    "files": [
+      "20261217_070452901_iOS.heic",
+      "20261217_070457641_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "中國信託綜合證券 CTBC Securities",
+    "companyFolder": "中國信託證券_CTBCSec",
+    "name": "楊蕙瑛",
+    "enName": "Tina Yang",
+    "tier": 3,
+    "title": "法人業務部 業務經理 (Sales Manager, Institutional Sales)",
+    "phone": "(02)6639-2876 / 6639-2000 ext.2876",
+    "mobile": "0933-457-845",
+    "fax": "(02)5581-3889 / 6639-2230",
+    "email": "tina.yang@ctbcsec.com",
+    "address": "11568 臺北市南港區經貿二路168號3樓",
+    "files": [
+      "20261217_070503521_iOS.heic",
+      "20261217_070507604_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "中國信託商業銀行 CTBC Bank",
+    "companyFolder": "中國信託銀行_CTBCBank",
+    "name": "李建佑",
+    "enName": "Henry Li",
+    "tier": 2,
+    "title": "股權投資部 協理 (VP, Equities Investment Desk)",
+    "phone": "(02)3327-7777 ext.6509",
+    "mobile": "",
+    "fax": "(02)2653-9825",
+    "email": "henry.li@ctbcbank.com",
+    "address": "11568 臺北市南港區經貿二路168號5樓",
+    "files": [
+      "20261217_070515801_iOS.heic",
+      "20261217_070520534_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "鄧維慎",
+    "enName": "William Deng",
+    "tier": 2,
+    "title": "瑞銀投資研究 執行董事／高級亞洲及中國經濟分析師 (ED, Senior Asia & China Economist)",
+    "phone": "+852-2971-6765",
+    "mobile": "+852-9709-2374",
+    "fax": "",
+    "email": "william-w.deng@ubs.com",
+    "address": "香港中環金融街八號 國際金融中心第二期52樓",
+    "files": [
+      "20261217_070527543_iOS.heic",
+      "20261217_070532037_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "劉宇喬",
+    "enName": "Haas Liu",
+    "tier": 2,
+    "title": "瑞銀投資研究 副總裁 (Director, UBS Investment Research)",
+    "phone": "+886-2-8722-7348 / 8722-7200",
+    "mobile": "",
+    "fax": "",
+    "email": "haas.liu@ubs.com",
+    "address": "110 台北市松仁路7號5樓 (國泰金融中心)",
+    "files": [
+      "20261217_070538714_iOS.heic",
+      "20261217_070542430_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "艾藍迪, CFA",
+    "enName": "Randy Abrams, CFA",
+    "tier": 1,
+    "title": "瑞銀投資研究 董事總經理 (Managing Director)",
+    "phone": "+886-2-8722-7338 / 8722-7200",
+    "mobile": "",
+    "fax": "+886-2-8722-7333",
+    "email": "randy.abrams@ubs.com",
+    "address": "110 台北市松仁路7號5樓 (國泰金融中心)",
+    "files": [
+      "20261217_070550660_iOS.heic",
+      "20261217_070554975_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "陳廷豪, CFA",
+    "enName": "Eric Chen, CFA",
+    "tier": 3,
+    "title": "瑞銀投資研究 助理副總裁 (Associate Director)",
+    "phone": "+886-2-8722-7357 / 8722-7200",
+    "mobile": "+886-937-744-918",
+    "fax": "+886-2-8722-7260",
+    "email": "eric-za.chen@ubs.com",
+    "address": "110 台北市松仁路7號5樓 (國泰金融中心)",
+    "files": [
+      "20261217_070601246_iOS.heic",
+      "20261217_070605194_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "張愷容",
+    "enName": "Diana Chang",
+    "tier": 2,
+    "title": "研究部 副總裁 (Director, Equity Research)",
+    "phone": "+886-2-8722-7335 / 8722-7200",
+    "mobile": "",
+    "fax": "",
+    "email": "Diana.Chang@ubs.com",
+    "address": "110 台北市松仁路7號5樓 (國泰金融中心)",
+    "files": [
+      "20261217_070616685_iOS.heic",
+      "20261217_070621160_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "胡蓉",
+    "enName": "Carol Hu",
+    "tier": 3,
+    "title": "瑞銀投資研究 助理副總裁 (Associate Director)",
+    "phone": "+886-2-8722-7362 / 8722-7200",
+    "mobile": "",
+    "fax": "",
+    "email": "carol.hu@ubs.com",
+    "address": "110 台北市松仁路7號5樓 (國泰金融中心)",
+    "files": [
+      "20261217_070629442_iOS.heic",
+      "20261217_070633475_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "徐伊人",
+    "enName": "Zoe Xu",
+    "tier": 3,
+    "title": "瑞銀投資研究 副董事 (Associate Director, HK/China Tech Equity Research)",
+    "phone": "+852-2971-7724",
+    "mobile": "",
+    "fax": "+852-2971-8153",
+    "email": "zoe-za.xu@ubs.com",
+    "address": "香港中環金融街八號 國際金融中心第二期52樓",
+    "files": [
+      "20261217_070639789_iOS.heic",
+      "20261217_070645651_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "王佳柏",
+    "enName": "Shawn Wang",
+    "tier": 2,
+    "title": "全球金融市場營業部 副總裁 (Director, Taiwan Advisory Sales, Global Markets)",
+    "phone": "+886-2-8722-7375 / 8722-7200",
+    "mobile": "+886-912-293-266",
+    "fax": "+886-2-8722-7270",
+    "email": "shawn.wang@ubs.com",
+    "address": "110 台北市松仁路7號5樓 (國泰金融中心)",
+    "files": [
+      "20261217_070702700_iOS.heic",
+      "20261217_070707349_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "陳星嘉",
+    "enName": "Grace Chen",
+    "tier": 2,
+    "title": "瑞銀投資研究 執行副總裁 (Executive Director)",
+    "phone": "+886-2-8722-7340 / 8722-7200",
+    "mobile": "",
+    "fax": "+886-2-8722-7260",
+    "email": "grace-h.chen@ubs.com",
+    "address": "110 台北市松仁路7號5樓 (國泰金融中心)",
+    "files": [
+      "20261217_070717266_iOS.heic",
+      "20261217_070721522_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "宋容",
+    "enName": "Jason Sung",
+    "tier": 3,
+    "title": "瑞銀投資研究 助理副總裁 (Associate Director)",
+    "phone": "+886-2-8722-7345 / 8722-7200",
+    "mobile": "",
+    "fax": "+886-2-8722-7260",
+    "email": "jason.sung@ubs.com",
+    "address": "110 台北市松仁路7號5樓 (國泰金融中心)",
+    "files": [
+      "20261217_070731181_iOS.heic",
+      "20261217_070734651_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "陳雅麗",
+    "enName": "Alice Chen",
+    "tier": 2,
+    "title": "瑞銀投資研究 副總裁 (Director)",
+    "phone": "+886-2-8722-7343 / 8722-7200",
+    "mobile": "",
+    "fax": "+886-2-8722-7260",
+    "email": "alice.chen@ubs.com",
+    "address": "110 台北市松仁路7號5樓 (國泰金融中心)",
+    "files": [
+      "20261217_070741351_iOS.heic",
+      "20261217_070745997_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "瑞銀證券 UBS",
+    "companyFolder": "瑞銀證券_UBS",
+    "name": "林莉鈞",
+    "enName": "Sunny Lin",
+    "tier": 2,
+    "title": "瑞銀投資研究 執行副總裁 (Executive Director, Equity Research)",
+    "phone": "+886-2-8722-7346 / 8722-7200",
+    "mobile": "",
+    "fax": "+886-2-8722-7260",
+    "email": "sunny.lin@ubs.com",
+    "address": "110 台北市松仁路7號5樓 (國泰金融中心)",
+    "files": [
+      "20261217_070754621_iOS.heic",
+      "20261217_070759661_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "Silver Oaktree Investment",
+    "companyFolder": "SilverOaktree",
+    "name": "傅旭正",
+    "enName": "Fu, Hsu Cheng",
+    "tier": 1,
+    "title": "CIO",
+    "phone": "",
+    "mobile": "+886-953-618-105",
+    "fax": "",
+    "email": "hc_fu@svotcapital.com",
+    "address": "台北市松山區健康路290號5-1F",
+    "files": [
+      "20261217_070810804_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "Silver Oaktree Investment",
+    "companyFolder": "SilverOaktree",
+    "name": "方嬿棠",
+    "enName": "Fang, Yan Tang",
+    "tier": 5,
+    "title": "Analyst",
+    "phone": "",
+    "mobile": "+886-910-755-621",
+    "fax": "",
+    "email": "mandy_fang@svotcapital.com",
+    "address": "台北市松山區健康路290號5-1F",
+    "files": [
+      "20261217_070820385_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "鼎碩資本投資 Triple H Capital",
+    "companyFolder": "鼎碩資本_TripleH",
+    "name": "鄭傅士",
+    "enName": "Carter Cheng",
+    "tier": 3,
+    "title": "研究部經理",
+    "phone": "02-2799-1775 #31",
+    "mobile": "+886-972-508-311",
+    "fax": "02-2799-1792",
+    "email": "sam_ch2003@hotmail.com.tw",
+    "address": "114 台北市內湖區基湖路35巷16號3樓之3",
+    "files": [
+      "20261217_070826684_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "匠人資本 Artisan Partners",
+    "companyFolder": "匠人資本_ArtisanPartners",
+    "name": "戴法",
+    "enName": "Daniel Dai",
+    "tier": 5,
+    "title": "分析師 (Analyst, Artisan China Post-Venture)",
+    "phone": "+852-3002-4947",
+    "mobile": "+852-9209-2086",
+    "fax": "",
+    "email": "DANIEL.DAI@ARTISANPARTNERS.COM",
+    "address": "香港中環金融街8號 國際金融中心二期33層 3311-3313室",
+    "files": [
+      "20261217_070838561_iOS.heic",
+      "20261217_070844967_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "山河資本 MY.ALPHA",
+    "companyFolder": "山河資本_MYAlpha",
+    "name": "李易達",
+    "enName": "Yida Li",
+    "tier": 2,
+    "title": "副總裁 / 研究 (VP, Research)",
+    "phone": "+852-3718-5875",
+    "mobile": "+852-6687-1568",
+    "fax": "",
+    "email": "yli@myam.com",
+    "address": "18/F, Unit 1801 & 1802, Two Chinachem Central, 26 Des Voeux Road Central, Hong Kong",
+    "files": [
+      "20261217_070852955_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "鉅凱投資 GK Investments",
+    "companyFolder": "鉅凱投資_GKInvestments",
+    "name": "林芝琦",
+    "enName": "Chrissy Lin",
+    "tier": 3,
+    "title": "經理 (Manager)",
+    "phone": "02-8789-5703",
+    "mobile": "0988-563-786",
+    "fax": "02-8780-8049",
+    "email": "chrissy.lin@gki.com.tw",
+    "address": "11072 台北市信義區忠孝東路四段516號2樓之1",
+    "files": [
+      "20261217_070900500_iOS.heic",
+      "20261217_070906611_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "三商美邦人壽 Mercuries Life",
+    "companyFolder": "三商美邦人壽_MercuriesLife",
+    "name": "蒲大衛",
+    "enName": "David Pu",
+    "tier": 5,
+    "title": "權益投資部 研究員 (Equity Analyst)",
+    "phone": "(02)2345-5511 ext.81625",
+    "mobile": "",
+    "fax": "(02)2725-3883",
+    "email": "david.tw.pu@mail.mli.com.tw",
+    "address": "114057 台北市內湖區石潭路58號",
+    "files": [
+      "20261217_070915045_iOS.heic",
+      "20261217_070919892_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "新光銀行 Shin Kong Bank",
+    "companyFolder": "新光銀行_ShinKongBank",
+    "name": "江承儒",
+    "enName": "Bernard Chiang",
+    "tier": 4,
+    "title": "金融交易部 襄理 (Assistant Manager, Financial Trading Dept.)",
+    "phone": "(02)8758-7268 / 8758-7288 ext.7368",
+    "mobile": "",
+    "fax": "(02)8789-5552",
+    "email": "cheng-ju@skbank.com.tw",
+    "address": "11073 台北市松仁路32號3樓之1",
+    "files": [
+      "20261217_070939735_iOS.heic",
+      "20261217_070945317_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "凱基人壽 KGI Life",
+    "companyFolder": "凱基人壽_KGILife",
+    "name": "周郁容",
+    "enName": "Rita Chou",
+    "tier": 5,
+    "title": "證券投資部 專員 (Equity Investment Dept.)",
+    "phone": "02-6606-3380 / 2719-6678 ext.1806",
+    "mobile": "",
+    "fax": "",
+    "email": "rita.chou@kgilife.com.tw",
+    "address": "105021 臺北市松山區敦化北路135號",
+    "files": [
+      "20261217_070952267_iOS.heic",
+      "20261217_070956568_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "凱基人壽 KGI Life",
+    "companyFolder": "凱基人壽_KGILife",
+    "name": "余宗穎",
+    "enName": "Josh Yu",
+    "tier": 4,
+    "title": "證券投資部 投資副理 (Investment Assistant Manager)",
+    "phone": "02-6600-8329 / 2719-6678 ext.1876",
+    "mobile": "",
+    "fax": "02-2712-0610",
+    "email": "josh.yu@kgilife.com.tw",
+    "address": "105021 臺北市松山區敦化北路135號",
+    "files": [
+      "20261217_071005840_iOS.heic",
+      "20261217_071010067_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "國泰投信 Cathay Securities Investment Trust",
+    "companyFolder": "國泰投信_CathaySITE",
+    "name": "張瀞云",
+    "enName": "Shirley Chang",
+    "tier": 4,
+    "title": "全權委託一處 投資副理 (Manager, Discretionary I Division)",
+    "phone": "02-2700-8399 ext.3627",
+    "mobile": "",
+    "fax": "02-2707-5330",
+    "email": "shirley@cathaysite.com.tw",
+    "address": "10681 台北市大安區敦化南路二段39號6樓",
+    "files": [
+      "20261217_071056053_iOS.heic",
+      "20261217_071101144_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "南山人壽 Nan Shan Life",
+    "companyFolder": "南山人壽_NanShanLife",
+    "name": "曾品菁",
+    "enName": "Lillian Zeng",
+    "tier": 5,
+    "title": "證券投資部 專員 (Specialist, Equity Investment Dept.)",
+    "phone": "02-8758-8888 #85716",
+    "mobile": "",
+    "fax": "02-8786-7180",
+    "email": "Lillian-PJ.Zeng@NANSHAN.com.tw",
+    "address": "110401 臺北市信義區莊敬路168號12樓",
+    "files": [
+      "20261217_071107698_iOS.heic",
+      "20261217_071112873_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "富邦人壽 Fubon Life Insurance",
+    "companyFolder": "富邦人壽_FubonLife",
+    "name": "黃楷瀚",
+    "enName": "Kevin Huang",
+    "tier": 4,
+    "title": "證券投資部 專案副理 (Deputy Manager, Securities Investment Dept.)",
+    "phone": "(02)8771-6699 ext.31239",
+    "mobile": "0912-370-956",
+    "fax": "(02)6601-2327",
+    "email": "kaihan.huang@fubon.com",
+    "address": "105408 台北市松山區敦化南路一段108號9樓",
+    "files": [
+      "20261217_071120575_iOS.heic",
+      "20261217_071124478_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "富邦人壽 Fubon Life Insurance",
+    "companyFolder": "富邦人壽_FubonLife",
+    "name": "張鈺驊",
+    "enName": "Howard Chang",
+    "tier": 5,
+    "title": "證券投資部 專員 (Specialist, Securities Investment Dept.)",
+    "phone": "(02)8771-6699 ext.31238",
+    "mobile": "",
+    "fax": "(02)6601-2327",
+    "email": "howard.yh.chang@fubon.com",
+    "address": "105408 台北市松山區敦化南路一段108號9樓",
+    "files": [
+      "20261217_071131005_iOS.heic",
+      "20261217_071134664_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "遠雄人壽 Farglory Life",
+    "companyFolder": "遠雄人壽_FargloryLife",
+    "name": "許瑞祐",
+    "enName": "Juei-Yu Hsu",
+    "tier": 5,
+    "title": "股權投資部 股權研究科",
+    "phone": "02-2758-3099 ext.5922",
+    "mobile": "0921-337-764",
+    "fax": "02-8789-0020",
+    "email": "jueiyu_hsu@fglife.com.tw",
+    "address": "11073 台北市信義區松高路1號28樓",
+    "files": [
+      "20261217_071140598_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "Van Berkom Global Asset Management",
+    "companyFolder": "VanBerkom",
+    "name": "賴震銘, CFA",
+    "enName": "Lawrence LAI, CFA",
+    "tier": 1,
+    "title": "Managing Partner, Chief Investment Officer, Asia Equities",
+    "phone": "+852-3665-7350",
+    "mobile": "",
+    "fax": "",
+    "email": "llai@vanberkomglobal.com",
+    "address": "31-32/F Hysan Place, Causeway Bay, Hong Kong",
+    "files": [
+      "20261217_071151778_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "南山人壽 Nan Shan Life",
+    "companyFolder": "南山人壽_NanShanLife",
+    "name": "高佳儀",
+    "enName": "Chiayi Kao",
+    "tier": 5,
+    "title": "證券投資部 專員 (Specialist, Equity Investment Dept.)",
+    "phone": "02-8758-8888 #85437",
+    "mobile": "",
+    "fax": "02-8786-7180",
+    "email": "Chiayi-CY.Kao@NANSHAN.com.tw",
+    "address": "110401 臺北市信義區莊敬路168號12樓",
+    "files": [
+      "20261217_071158575_iOS.heic",
+      "20261217_071203530_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "麥格理資本證券 Macquarie Capital",
+    "companyFolder": "麥格理證券_Macquarie",
+    "name": "田口 洋",
+    "enName": "Hiroshi Taguchi",
+    "tier": 5,
+    "title": "株式本部 調査部 (Research Analyst, Equities)",
+    "phone": "+81-3-3512-7867 / 3512-7900",
+    "mobile": "+81-70-3998-3409",
+    "fax": "",
+    "email": "hiroshi.taguchi@macquarie.com",
+    "address": "102-0094 東京都千代田区紀尾井町1-3 紀尾井タワー16階",
+    "files": [
+      "20261217_071225995_iOS.heic",
+      "20261217_071231307_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "麥格理資本證券 Macquarie Capital",
+    "companyFolder": "麥格理證券_Macquarie",
+    "name": "柳志達",
+    "enName": "Richard Liu",
+    "tier": 1,
+    "title": "總經理 / 台灣股票主管 (Associate Director, Head of Taiwan Equities)",
+    "phone": "(886-2)2734-7590 / 2734-7500",
+    "mobile": "(886)983-887-584",
+    "fax": "(886-2)8772-1499",
+    "email": "richard.liu@macquarie.com",
+    "address": "10492 台北市中山區復興南路一段2號5樓",
+    "files": [
+      "20261217_071239070_iOS.heic",
+      "20261217_071242726_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "麥格理資本證券 Macquarie Capital",
+    "companyFolder": "麥格理證券_Macquarie",
+    "name": "賴昱璋",
+    "enName": "Arthur Lai",
+    "tier": 2,
+    "title": "亞洲區科技研究主管 (Head of Technology Research, Asia)",
+    "phone": "+852-3922-4216",
+    "mobile": "+852-9288-6387",
+    "fax": "",
+    "email": "art.lai@macquarie.com",
+    "address": "香港中環港景街一號 國際金融中心一期22樓",
+    "files": [
+      "20261217_071252744_iOS.heic",
+      "20261217_071257420_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "麥格理資本證券 Macquarie Capital",
+    "companyFolder": "麥格理證券_Macquarie",
+    "name": "葉亞寧",
+    "enName": "Ashley Yeh",
+    "tier": 4,
+    "title": "商品及全球市場 (Commodities and Global Markets)",
+    "phone": "(886-2)2734-7595 / 2734-7500",
+    "mobile": "(886)915-319-595",
+    "fax": "(886-2)8772-1499",
+    "email": "ashley.yeh@macquarie.com",
+    "address": "10492 台北市中山區復興南路一段2號5樓",
+    "files": [
+      "20261217_071305757_iOS.heic",
+      "20261217_071310396_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "麥格理資本證券 Macquarie Capital",
+    "companyFolder": "麥格理證券_Macquarie",
+    "name": "林雍策",
+    "enName": "Michael Lin",
+    "tier": 3,
+    "title": "證券業務部 資深經理 (Senior Manager, Equity Sales)",
+    "phone": "(886-2)2734-7580 / 2734-7500",
+    "mobile": "(886)987-057-293",
+    "fax": "(886-2)8772-1499",
+    "email": "michael.lin@macquarie.com",
+    "address": "10492 台北市中山區復興南路一段2號5樓",
+    "files": [
+      "20261217_071319321_iOS.heic",
+      "20261217_071323392_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "麥格理資本證券 Macquarie Capital",
+    "companyFolder": "麥格理證券_Macquarie",
+    "name": "蔡秉儒",
+    "enName": "Kaylin Tsai",
+    "tier": 3,
+    "title": "研究部 資深協理 (Analyst, Equities Research)",
+    "phone": "(886-2)2734-7523 / 2734-7500",
+    "mobile": "(886)987-656-251",
+    "fax": "(886-2)8772-1500",
+    "email": "kaylin.tsai@macquarie.com",
+    "address": "10492 台北市中山區復興南路一段2號5樓",
+    "files": [
+      "20261217_071333333_iOS.heic",
+      "20261217_071337834_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "瑞士百達資產管理 Pictet Asset Management",
+    "companyFolder": "瑞士百達資產管理_Pictet",
+    "name": "杜一, CFA",
+    "enName": "YI DU, CFA",
+    "tier": 2,
+    "title": "亞洲主題投資主管 / 資深基金經理 (Head of Asia Thematic Research, Senior Investment Manager)",
+    "phone": "+41 58 323 3281",
+    "mobile": "+41 79 921 2188",
+    "fax": "",
+    "email": "ydu@pictet.com",
+    "address": "Route des Acacias 60, 1211 Geneva 73, Switzerland",
+    "files": [
+      "20261217_071346565_iOS.heic",
+      "20261217_071353196_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "街口投信 JKO Asset Management",
+    "companyFolder": "街口投信_JKO",
+    "name": "丁圓圓",
+    "enName": "Joyce Ting",
+    "tier": 3,
+    "title": "基金管理部 基金經理 (Fund Manager)",
+    "phone": "+886-2-2750-5555 ext.628",
+    "mobile": "",
+    "fax": "+886-2-2772-1254",
+    "email": "Joyce.Ting@jkoam.com",
+    "address": "10666 臺北市大安區市民大道三段206號9樓",
+    "files": [
+      "20261217_071407126_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "群益投信 Capital Investment Trust",
+    "companyFolder": "群益投信_CapitalFund",
+    "name": "張智彥",
+    "enName": "Jorge Chang",
+    "tier": 5,
+    "title": "資產管理部 研究員 (Analyst, Discretionary Asset Management)",
+    "phone": "02-2706-7688 #303",
+    "mobile": "",
+    "fax": "02-2708-6341",
+    "email": "JorgeChang@mail.citfund.com.tw",
+    "address": "106 台北市大安區敦化南路二段69號15樓",
+    "files": [
+      "20261217_071415239_iOS.heic",
+      "20261217_071420002_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "合作金庫證券 TCFHC Securities",
+    "companyFolder": "合庫證券_TCFHCSec",
+    "name": "林勁瑋",
+    "enName": "",
+    "tier": 5,
+    "title": "經紀總公司法人組",
+    "phone": "02-2731-9987 分機212",
+    "mobile": "0989-636-638",
+    "fax": "02-8771-3308 / 8771-0312",
+    "email": "JINWEILIN@tcfhc-sec.com.tw",
+    "address": "106663 台北市忠孝東路四段285號1樓",
+    "files": [
+      "20261217_071427031_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "國票綜合證券 IBF Securities",
+    "companyFolder": "國票證券_IBFS",
+    "name": "李慧瑛",
+    "enName": "",
+    "tier": 5,
+    "title": "法人部 專員",
+    "phone": "(02)8771-9404 / 2528-6999 轉602",
+    "mobile": "",
+    "fax": "(02)2528-1339",
+    "email": "a25089@ibfs.com.tw",
+    "address": "10571 台北市南京東路五段188號15樓",
+    "files": [
+      "20261217_071438233_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "國票綜合證券 IBF Securities",
+    "companyFolder": "國票證券_IBFS",
+    "name": "馬意媃",
+    "enName": "",
+    "tier": 5,
+    "title": "法人部 專員",
+    "phone": "(02)2528-6999 轉606",
+    "mobile": "",
+    "fax": "(02)2528-1339",
+    "email": "A25101@ibfs.com.tw",
+    "address": "10571 台北市南京東路五段188號15樓",
+    "files": [
+      "20261217_071445714_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "國票綜合證券 IBF Securities",
+    "companyFolder": "國票證券_IBFS",
+    "name": "蘇儀慧",
+    "enName": "",
+    "tier": 4,
+    "title": "法人部 業務副理",
+    "phone": "(02)2778-6205 / 2528-6999 轉603",
+    "mobile": "0987-629-287",
+    "fax": "(02)2528-1339",
+    "email": "A02860@ibfs.com.tw",
+    "address": "10571 台北市南京東路五段188號15樓",
+    "files": [
+      "20261217_071451952_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "國票綜合證券 IBF Securities",
+    "companyFolder": "國票證券_IBFS",
+    "name": "蔡宗學",
+    "enName": "",
+    "tier": 2,
+    "title": "安和分公司 協理",
+    "phone": "(02)2325-7548 / 2755-7999 轉888·889",
+    "mobile": "0956-138-868",
+    "fax": "(02)2325-7780",
+    "email": "mgr779z@wls.com.tw",
+    "address": "10679 台北市信義路四段382號3樓",
+    "files": [
+      "20261217_071458128_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "福邦證券／福邦投顧 Grand Fortune Securities",
+    "companyFolder": "福邦證券_GrandFortune",
+    "name": "郭育呈",
+    "enName": "",
+    "tier": 3,
+    "title": "福邦證券投資顧問 專業資深經理",
+    "phone": "(02)2383-6964 / 2383-6977 分機964",
+    "mobile": "0987-398-002",
+    "fax": "(02)2371-2167",
+    "email": "yuchengkuo@mail.gfortune.com.tw",
+    "address": "10041 台北市中正區忠孝西路一段6號14樓",
+    "files": [
+      "20261217_071505422_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "福邦證券／福邦投顧 Grand Fortune Securities",
+    "companyFolder": "福邦證券_GrandFortune",
+    "name": "陳家鄞",
+    "enName": "Ann Chen",
+    "tier": 3,
+    "title": "經紀部法人組 業務經理 (Sales Manager, Broker Department)",
+    "phone": "(02)2371-2018 / 2383-6888 分機521",
+    "mobile": "0932-146-178",
+    "fax": "(02)2361-0600",
+    "email": "jiayinchen@mail.gfortune.com.tw",
+    "address": "10041 台北市中正區忠孝西路一段6號5樓",
+    "files": [
+      "20261217_071514668_iOS.heic",
+      "20261217_071519818_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "元大證券 Yuanta Securities",
+    "companyFolder": "元大證券_YuantaSec",
+    "name": "簡名萱",
+    "enName": "Michelle",
+    "tier": 5,
+    "title": "法人部 業務高等專員 (Senior Associate, Dept. of Institutional Investors)",
+    "phone": "02-2717-7777 分機3353",
+    "mobile": "0978-092-077",
+    "fax": "02-2718-9675",
+    "email": "michelle.chien@yuanta.com",
+    "address": "台北市中山區南京東路三段219號11樓",
+    "files": [
+      "20261217_071537741_iOS.heic",
+      "20261217_071542318_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "元大證券 Yuanta Securities",
+    "companyFolder": "元大證券_YuantaSec",
+    "name": "何國瑋",
+    "enName": "Albert Hoe",
+    "tier": 4,
+    "title": "投資銀行業務部 專業資深副理 (Senior Deputy Manager, Investment Banking Dept.)",
+    "phone": "02-2718-1234 分機6660",
+    "mobile": "0978-628-670",
+    "fax": "02-2772-6138",
+    "email": "kuokwee.hoe@yuanta.com",
+    "address": "台北市大安區仁愛路三段157號5樓",
+    "files": [
+      "20261217_071550775_iOS.heic",
+      "20261217_071554880_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "元大證券 Yuanta Securities",
+    "companyFolder": "元大證券_YuantaSec",
+    "name": "連湘涵",
+    "enName": "Debra Lien",
+    "tier": 2,
+    "title": "投資銀行業務部 資深協理 (Senior Assistant Vice President, Investment Banking Dept.)",
+    "phone": "02-2718-1234 分機6762",
+    "mobile": "0920-801-092",
+    "fax": "02-2772-7909",
+    "email": "DebraLien@yuanta.com",
+    "address": "台北市大安區仁愛路三段157號5樓",
+    "files": [
+      "20261217_071602007_iOS.heic",
+      "20261217_071607930_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "元大證券 Yuanta Securities",
+    "companyFolder": "元大證券_YuantaSec",
+    "name": "林雨田",
+    "enName": "Victor Lin",
+    "tier": 2,
+    "title": "投資銀行業務部 資深協理 (Senior Assistant Vice President, Investment Banking Dept.)",
+    "phone": "02-2718-1234 分機6679",
+    "mobile": "0915-929-405",
+    "fax": "02-2772-7718",
+    "email": "VictorLin@yuanta.com",
+    "address": "台北市敦化南路一段66號11樓",
+    "files": [
+      "20261217_071613610_iOS.heic",
+      "20261217_071618298_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "復華投信 Fuh Hwa SITE",
+    "companyFolder": "復華投信_FuhHwa",
+    "name": "黃渝惠",
+    "enName": "Yuhui Huang",
+    "tier": 5,
+    "title": "行政管理處 助理研究員 (Assistant Analyst, Administration Division)",
+    "phone": "(02)8161-6614 / 8161-6800 分機614",
+    "mobile": "0910-951-705",
+    "fax": "(02)8772-8000",
+    "email": "yuhui_huang@fhtrust.com.tw",
+    "address": "台北市10492八德路二段308號8樓",
+    "files": [
+      "20261217_071629369_iOS.heic",
+      "20261217_071633898_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "復華投信 Fuh Hwa SITE",
+    "companyFolder": "復華投信_FuhHwa",
+    "name": "白若善, CFA",
+    "enName": "Joseph Pai, CFA",
+    "tier": 2,
+    "title": "董事長室 特別助理 (Executive Special Assistant, Chairman Office)",
+    "phone": "(02)8161-6696 / 8161-6800 分機696",
+    "mobile": "",
+    "fax": "(02)8772-0606",
+    "email": "joseph_pai@fhtrust.com.tw",
+    "address": "台北市10492八德路二段308號8樓",
+    "files": [
+      "20261217_071642804_iOS.heic",
+      "20261217_071648025_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "承軒資本家族辦公室 Better Future Capital",
+    "companyFolder": "承軒資本_BetterFutureCapital",
+    "name": "秦鈺翔",
+    "enName": "Sean Chin",
+    "tier": 5,
+    "title": "研究員 (Research Analyst)",
+    "phone": "+886-2-2557-9087",
+    "mobile": "+886-912-969-936",
+    "fax": "+886-2-2557-0182",
+    "email": "seanchinmarbo@gmail.com",
+    "address": "台北市大同區迪化街一段289號",
+    "files": [
+      "20261217_071657653_iOS.heic",
+      "20261217_071703025_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "群益投信 Capital Investment Trust",
+    "companyFolder": "群益投信_CapitalFund",
+    "name": "蔡彥正",
+    "enName": "Daniel Tsai",
+    "tier": 2,
+    "title": "資產管理部 專業副總 (Vice President, Discretionary Asset Management)",
+    "phone": "02-2706-7688 #353",
+    "mobile": "",
+    "fax": "02-2708-6341",
+    "email": "DanielTsai@mail.citfund.com.tw",
+    "address": "106 台北市大安區敦化南路二段69號15樓",
+    "files": [
+      "20261217_071709816_iOS.heic",
+      "20261217_071713888_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "美商高盛亞洲證券 Goldman Sachs",
+    "companyFolder": "高盛證券_GoldmanSachs",
+    "name": "黃泓人",
+    "enName": "Ryan Huang, CFA",
+    "tier": 5,
+    "title": "環球投資研究 亞太區 (Global Investment Research, Asia Pacific)",
+    "phone": "(886)2-2730-4084",
+    "mobile": "(886)966-123-081",
+    "fax": "",
+    "email": "ryan.huang@gs.com",
+    "address": "106428 臺北市敦化南路二段207號遠企大樓11樓",
+    "files": [
+      "20261217_071725056_iOS.heic",
+      "20261217_071734232_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "美商高盛亞洲證券 Goldman Sachs",
+    "companyFolder": "高盛證券_GoldmanSachs",
+    "name": "王冠詔",
+    "enName": "Chao Wang",
+    "tier": 2,
+    "title": "執行董事 / 環球投資研究 亞太區 (Executive Director, Global Investment Research, Asia Pacific)",
+    "phone": "(886)2-2730-4195",
+    "mobile": "(886)955-131-071",
+    "fax": "",
+    "email": "kuan-chao.wang@gs.com",
+    "address": "106428 臺北市敦化南路二段207號遠企大樓11樓",
+    "files": [
+      "20261217_071759127_iOS.heic",
+      "20261217_071803338_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "06",
+    "industry": "六、金融機構 (Buy-Side 投信/壽險/投顧)",
+    "industryFolder": "06_金融機構_BuySide_投信壽險投顧",
+    "company": "全球人壽 TransGlobe Life",
+    "companyFolder": "全球人壽_TransGlobeLife",
+    "name": "楊其燁",
+    "enName": "Ethan Yang",
+    "tier": 4,
+    "title": "權益證券投資處 襄理 (Senior Supervisor, Equity Investment Dept.)",
+    "phone": "(02)6613-6660 / 6639-9999 分機6660",
+    "mobile": "",
+    "fax": "",
+    "email": "Ethanyang@transglobe.com.tw",
+    "address": "110 臺北市信義區市民大道六段288號14樓",
+    "files": [
+      "20261217_071811523_iOS.heic",
+      "20261217_071816028_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "滙豐證券／滙豐環球研究 HSBC Securities",
+    "companyFolder": "滙豐證券_HSBC",
+    "name": "阮辰靖",
+    "enName": "Carol Juan",
+    "tier": 3,
+    "title": "副總裁 / 證券分析師 環球研究 (Associate Director, Research Analyst, Global Research)",
+    "phone": "(02)6631-2862",
+    "mobile": "0958-028-677",
+    "fax": "",
+    "email": "carol.cc.juan@hsbc.com.tw",
+    "address": "110615 台北市信義區信義路五段7號54樓",
+    "files": [
+      "20261217_071834640_iOS.heic",
+      "20261217_071838308_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "滙豐證券／滙豐環球研究 HSBC Securities",
+    "companyFolder": "滙豐證券_HSBC",
+    "name": "夏昱斌",
+    "enName": "Edison Hsia",
+    "tier": 3,
+    "title": "副總裁 / 證券分析師 環球研究 (Associate Director, Global Research)",
+    "phone": "(02)6631-2868",
+    "mobile": "(886)930-425-383",
+    "fax": "",
+    "email": "edison.yp.hsia@hsbc.com.tw",
+    "address": "110615 台北市信義區信義路五段7號54樓",
+    "files": [
+      "20261217_071900520_iOS.heic",
+      "20261217_071904580_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "07",
+    "industry": "七、金融機構 (Sell-Side 證券/投行/銀行/資融)",
+    "industryFolder": "07_金融機構_SellSide_證券投行銀行資融",
+    "company": "滙豐證券／滙豐環球研究 HSBC Securities",
+    "companyFolder": "滙豐證券_HSBC",
+    "name": "林首男",
+    "enName": "Chris Lin",
+    "tier": 2,
+    "title": "資深副總裁 / 經紀業務部主管 (Head of Taiwan Equity Sales)",
+    "phone": "(02)6610-1858",
+    "mobile": "0979-182-166",
+    "fax": "(02)6603-3777",
+    "email": "chris.s.n.lin@hsbc.com.tw",
+    "address": "110615 台北市信義區信義路五段7號54樓",
+    "files": [
+      "20261217_071910457_iOS.heic",
+      "20261217_071913572_iOS.heic"
+    ]
+  },
+  {
+    "industryId": "05",
+    "industry": "五、電子零組件與被動元件業",
+    "industryFolder": "05_電子零組件與被動元件業",
+    "company": "山太士股份有限公司 Suntex (3595)",
+    "companyFolder": "山太士_3595",
+    "name": "方慧思",
+    "enName": "Daphany Fang",
+    "tier": 1,
+    "title": "財務行政部 財務長 (CFO, Finance & Administration Dept.)",
+    "phone": "03-5550999 ext:306",
+    "mobile": "0972-692-208",
+    "fax": "03-5537640",
+    "email": "daphany@amctape.com",
+    "address": "新竹縣竹北市沿河街28巷158號",
+    "files": [
+      "20261217_072001721_iOS.heic",
+      "20261217_072006520_iOS.heic"
+    ]
+  }
+];
+  batch9Contacts.forEach(item => {
+    const exists = cardsData.some(c => c.companyFolder === item.companyFolder && c.name === item.name);
+    if (!exists) {
+      cardsData.push(item);
+    }
+  });
+
   const totalIndustries = typeof INDUSTRIES !== "undefined" ? INDUSTRIES.length : 9;
   const totalCompanies = new Set(cardsData.map(c => c.industryFolder + "/" + c.companyFolder)).size;
   const totalContacts = cardsData.length;
@@ -2411,7 +3968,9 @@
     "address": "110615 台北市信義區信義路五段7號54樓",
     "files": [
       "20261110_061902705_iOS.heic",
-      "20261110_061906529_iOS.heic"
+      "20261110_061906529_iOS.heic",
+      "20261217_071846758_iOS.heic",
+      "20261217_071851219_iOS.heic"
     ]
   },
   {
